@@ -159,6 +159,36 @@ def cmd_chapters(args: argparse.Namespace) -> int:
     return 0
 
 
+NOUNS_FILE = "ref-nouns.tsv"
+
+
+def _pct(rate: float | None) -> str:
+    return "n/a" if rate is None else f"{rate:.0%}"
+
+
+def _is_transcript(path) -> bool:
+    return path.suffix == ".json" and path.stem.startswith(("amivoice-", "whisper-"))
+
+
+def cmd_nouns(args: argparse.Namespace) -> int:
+    """Write/refresh the hand-check list of reference nouns (keeps labels already set)."""
+    from . import amivoice, evaluate
+
+    _, target = _episode(args.show, args.episode)
+    path = _episode_dir(args.show, target) / NOUNS_FILE
+    existing = evaluate.load_labels(path) if path.exists() else {}
+    run_dir = _run_dir(args.show, target)
+    transcripts = {p.stem: amivoice.Transcript.load(p).tokens
+                   for p in sorted(run_dir.glob("*.json")) if _is_transcript(p)}
+    labels = evaluate.candidate_labels(target.chapters, transcripts, existing)
+    evaluate.save_labels(path, labels)
+    for l in labels:
+        print(f"{l.noun}\tproper={l.proper}\tspoken={l.spoken}\t{l.note}")
+    todo = sum(l.unchecked for l in labels)
+    print(f"{len(labels)} nouns, {todo} still need a y/n -> {path}")
+    return 0
+
+
 def cmd_eval(args: argparse.Namespace) -> int:
     import json
     from dataclasses import asdict
@@ -169,6 +199,11 @@ def cmd_eval(args: argparse.Namespace) -> int:
     run_dir = _run_dir(args.show, target)
     lo, hi = args.start, (args.start + args.duration) if args.duration else float("inf")
     ref = [c for c in target.chapters if lo <= c.start < hi]
+    labels_path = _episode_dir(args.show, target) / NOUNS_FILE
+    labels = evaluate.load_labels(labels_path) if labels_path.exists() else None
+    counted = {k for k, v in labels.items() if v.counted} if labels is not None else None
+    if labels is None:
+        print(f"note: no {NOUNS_FILE} yet (run `chapterbot nouns`); scoring every heading noun")
     rows = {}
     for name in args.pred:
         data = json.loads((run_dir / f"chapters-{name}.json").read_text(encoding="utf-8"))
@@ -176,7 +211,8 @@ def cmd_eval(args: argparse.Namespace) -> int:
         transcript_name = name.split("-hint")[0]
         tokens = amivoice.Transcript.load(run_dir / f"{transcript_name}.json").tokens
         b = evaluate.score_boundaries(ref, pred)
-        n = evaluate.score_nouns(ref, pred, tokens)
+        n = evaluate.score_nouns(ref, pred, tokens, spoken=counted)
+        unchecked = sorted(k for k in n.reference if labels and k in labels and labels[k].unchecked)
         e = evaluate.edit_cost(ref, pred)
         rows[name] = {
             "boundary": {"precision": b.precision, "recall": b.recall, "f1": b.f1,
@@ -184,12 +220,14 @@ def cmd_eval(args: argparse.Namespace) -> int:
                          "predicted": b.predicted, "reference": b.reference},
             "nouns": {"reference": n.reference, "in_transcript": n.in_transcript,
                       "in_headings": n.in_headings, "transcript_rate": n.transcript_rate,
-                      "heading_rate": n.heading_rate},
+                      "heading_rate": n.heading_rate, "hand_checked": labels is not None,
+                      "unchecked": unchecked},
             "edit": asdict(e),
             "llm": data["stats"],
         }
         print(f"{name}: F1={b.f1:.2f} (±30s, median {b.median_offset}) "
-              f"nouns transcript={n.transcript_rate:.0%} headings={n.heading_rate:.0%} "
+              f"nouns({len(n.reference)}{', ' + str(len(unchecked)) + ' unchecked' if unchecked else ''}) "
+              f"transcript={_pct(n.transcript_rate)} headings={_pct(n.heading_rate)} "
               f"edit +{e.lines_added}/-{e.lines_deleted}/~{e.lines_modified} chars={e.char_edits}")
     out = run_dir / f"eval{_seg(args)}.json"
     out.write_text(json.dumps(rows, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -265,6 +303,11 @@ def build_parser() -> argparse.ArgumentParser:
     c.add_argument("--transcript", required=True, help="file stem under runs/, e.g. amivoice-l2")
     c.add_argument("--hint", choices=["l1", "l2"], help="give the LLM the word list (post-correction)")
     c.set_defaults(func=cmd_chapters)
+
+    nn = sub.add_parser("nouns", help="list reference nouns for hand-checking (proper? spoken?)")
+    nn.add_argument("--show", required=True)
+    nn.add_argument("--episode", type=int, required=True)
+    nn.set_defaults(func=cmd_nouns)
 
     e = sub.add_parser("eval", help="compare chapters with the show notes")
     e.add_argument("--show", required=True)

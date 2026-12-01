@@ -9,9 +9,10 @@ from __future__ import annotations
 
 import re
 import time
+import unicodedata
 from dataclasses import dataclass, field
 
-from . import llm
+from . import llm, terms
 from .amivoice import Token
 from .chapters import Chapter, format_timestamp, parse_timestamp
 
@@ -117,12 +118,46 @@ def tidy(chapters: list[Chapter], *, min_chapter: float = MIN_CHAPTER) -> list[C
     return out
 
 
+def word_confidence(word: str, tokens: list[Token]) -> float | None:
+    """Lowest confidence among the tokens that spell `word` (best occurrence), None if never heard.
+
+    Works across token boundaries, so sub-word tokens (whisper: "Real" + "ities") still count.
+    """
+    chars: list[str] = []
+    owner: list[int] = []
+    for i, t in enumerate(tokens):
+        for ch in unicodedata.normalize("NFKC", t.written).lower():
+            if not ch.isspace():
+                chars.append(ch)
+                owner.append(i)
+    text = "".join(chars)
+    needle = unicodedata.normalize("NFKC", word).lower().replace(" ", "")
+    best = None
+    pos = text.find(needle) if needle else -1
+    while pos >= 0:
+        conf = min(tokens[i].confidence for i in set(owner[pos:pos + len(needle)]))
+        best = conf if best is None else max(best, conf)
+        pos = text.find(needle, pos + 1)
+    return best
+
+
 def mark_review(chapters: list[Chapter], tokens: list[Token], *, threshold: float = LOW_CONFIDENCE) -> None:
-    """Flag noun-like words in a title that were heard with low confidence inside that chapter."""
+    """Flag proper-noun-like words in a title that were heard with low confidence inside that chapter.
+
+    Generic words (AI, OSS, numbers, single letters) are never flagged: checking them wastes the
+    reviewer's attention.
+    """
     for i, c in enumerate(chapters):
         end = chapters[i + 1].start if i + 1 < len(chapters) else float("inf")
-        low = {t.written for t in tokens if c.start <= t.start < end and t.confidence < threshold}
-        c.needs_review = sorted({w for w in _NOUNISH.findall(c.title) if w in low})
+        inside = [t for t in tokens if c.start <= t.start < end]
+        flagged = set()
+        for w in _NOUNISH.findall(c.title):
+            if terms.is_generic(w):
+                continue
+            conf = word_confidence(w, inside)
+            if conf is not None and conf < threshold:
+                flagged.add(w)
+        c.needs_review = sorted(flagged)
 
 
 class RollingChapterizer:

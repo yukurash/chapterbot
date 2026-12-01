@@ -8,12 +8,15 @@ import statistics
 import unicodedata
 from dataclasses import dataclass, field
 
+from . import terms
 from .amivoice import Token
 from .chapters import Chapter
 
 TOLERANCE = 30.0
-_NOUN = re.compile(r"[A-Za-z][A-Za-z0-9.+#_-]*[A-Za-z0-9+#]|[A-Za-z]|[ァ-ヺー]{3,}")
-_STOP = {"AI", "OSS", "and", "the", "of", "to", "a", "in", "is"}  # too generic to count as a hit
+_WORD = r"(?:[A-Za-z][A-Za-z0-9.+#_-]*[A-Za-z0-9+#]|[A-Za-z])"
+# Latin names may span words ("Plan 9", "Data Vault", "Even G2"); katakana runs of 3+.
+_NOUN = re.compile(rf"{_WORD}(?: (?:{_WORD}|\d+))*|[ァ-ヺー]{{3,}}")
+LABELS = ("y", "n", "?")
 
 
 def norm(text: str) -> str:
@@ -21,8 +24,64 @@ def norm(text: str) -> str:
 
 
 def nouns(text: str) -> set[str]:
-    """Noun-like words in a heading: Latin words and katakana runs (3+)."""
-    return {m for m in _NOUN.findall(unicodedata.normalize("NFKC", text)) if m not in _STOP and len(m) > 1}
+    """Noun-like words in a heading: Latin words and katakana runs (3+), generic words removed."""
+    return {m for m in _NOUN.findall(unicodedata.normalize("NFKC", text)) if not terms.is_generic(m)}
+
+
+@dataclass
+class NounLabel:
+    """A hand-checked reference noun. proper: a name/term worth scoring (not ゴール or チーム).
+    spoken: actually said in the audio. Each is y / n / ? (not checked yet)."""
+
+    noun: str
+    proper: str = "?"
+    spoken: str = "?"
+    note: str = ""
+
+    @property
+    def counted(self) -> bool:
+        return self.proper != "n" and self.spoken != "n"
+
+    @property
+    def unchecked(self) -> bool:
+        return self.proper == "?" or self.spoken == "?"
+
+
+_HEADER = "noun\tproper\tspoken\tnote"
+
+
+def save_labels(path, labels: list[NounLabel]) -> None:
+    rows = [_HEADER] + [f"{l.noun}\t{l.proper}\t{l.spoken}\t{l.note}" for l in labels]
+    path.write_text("\n".join(rows) + "\n", encoding="utf-8")
+
+
+def load_labels(path) -> dict[str, NounLabel]:
+    out = {}
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("noun\t") or line.startswith("#"):
+            continue
+        cols = (line.split("\t") + ["?", "?", ""])[:4]
+        noun, proper, spoken, note = (c.strip() for c in cols)
+        if proper not in LABELS or spoken not in LABELS:
+            raise ValueError(f"{path}: bad label in line {line!r} (use y / n / ?)")
+        out[noun] = NounLabel(noun, proper, spoken, note)
+    return out
+
+
+def candidate_labels(ref: list[Chapter], transcripts: dict[str, list[Token]],
+                     existing: dict[str, NounLabel] | None = None) -> list[NounLabel]:
+    """Every reference noun, keeping hand labels; spoken=? becomes y when some transcript has it."""
+    existing = existing or {}
+    texts = {name: norm("".join(t.written for t in toks)) for name, toks in transcripts.items()}
+    out = []
+    for noun in sorted({n for c in ref for n in nouns(c.title)}):
+        label = existing.get(noun, NounLabel(noun))
+        heard = [name for name, text in texts.items() if norm(noun) in text]
+        if heard and label.spoken == "?":
+            label.spoken = "y"
+            label.note = "heard in: " + ", ".join(heard)
+        out.append(label)
+    return out
 
 
 @dataclass
@@ -76,12 +135,12 @@ class NounScore:
     in_headings: list[str]
 
     @property
-    def transcript_rate(self) -> float:
-        return len(self.in_transcript) / len(self.reference) if self.reference else 0.0
+    def transcript_rate(self) -> float | None:
+        return len(self.in_transcript) / len(self.reference) if self.reference else None  # nothing to score
 
     @property
-    def heading_rate(self) -> float:
-        return len(self.in_headings) / len(self.reference) if self.reference else 0.0
+    def heading_rate(self) -> float | None:
+        return len(self.in_headings) / len(self.reference) if self.reference else None  # nothing to score
 
     @property
     def missing(self) -> list[str]:
