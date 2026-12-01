@@ -1,0 +1,1222 @@
+[
+  {
+    "written": "Plan9",
+    "reading": "プランナイン",
+    "cls": "製品名"
+  },
+  {
+    "written": "plan9user",
+    "reading": "プランナインユーザー",
+    "cls": "名前"
+  },
+  {
+    "written": "Plan9",
+    "reading": "プランキュウ",
+    "cls": "製品名"
+  },
+  {
+    "written": "lufia",
+    "reading": "ルフィア",
+    "cls": "名前"
+  },
+  {
+    "written": "Go",
+    "reading": "ゴー",
+    "cls": "製品名"
+  },
+  {
+    "written": "Goサブ会",
+    "reading": "ゴーサブカイ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "plug",
+    "reading": "プラグ",
+    "cls": "製品名"
+  },
+  {
+    "written": "try",
+    "reading": "トライ",
+    "cls": "製品名"
+  },
+  {
+    "written": "RISC-V",
+    "reading": "リスクファイブ",
+    "cls": "製品名"
+  },
+  {
+    "written": "RISC-V",
+    "reading": "リスクブイ",
+    "cls": "製品名"
+  },
+  {
+    "written": "Mackerel",
+    "reading": "マカレル",
+    "cls": "製品名"
+  },
+  {
+    "written": "GigaViewer",
+    "reading": "ギガビューワー",
+    "cls": "製品名"
+  },
+  {
+    "written": "stefafafan",
+    "reading": "ステファファファン",
+    "cls": "名前"
+  },
+  {
+    "written": "RussCox",
+    "reading": "ラスコックス",
+    "cls": "名前"
+  },
+  {
+    "written": "Alef",
+    "reading": "アレフ",
+    "cls": "製品名"
+  },
+  {
+    "written": "flextime",
+    "reading": "フレックスタイム",
+    "cls": "製品名"
+  },
+  {
+    "written": "testtime",
+    "reading": "テストタイム",
+    "cls": "製品名"
+  },
+  {
+    "written": "GitHub",
+    "reading": "ギットハブ",
+    "cls": "製品名"
+  },
+  {
+    "written": "Git",
+    "reading": "ギット",
+    "cls": "製品名"
+  },
+  {
+    "written": "hokaccha",
+    "reading": "ホカッチャ",
+    "cls": "名前"
+  },
+  {
+    "written": "Adventar",
+    "reading": "アドベンター",
+    "cls": "製品名"
+  },
+  {
+    "written": "Sugamo.css",
+    "reading": "スガモシーエスエス",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "Ubie",
+    "reading": "ユビー",
+    "cls": "会社名"
+  },
+  {
+    "written": "カヤック",
+    "reading": "カヤック",
+    "cls": "会社名"
+  },
+  {
+    "written": "Qiita",
+    "reading": "キータ",
+    "cls": "製品名"
+  },
+  {
+    "written": "cmux",
+    "reading": "シーマックス",
+    "cls": "製品名"
+  },
+  {
+    "written": "difit",
+    "reading": "ディフィット",
+    "cls": "製品名"
+  },
+  {
+    "written": "Ghostty",
+    "reading": "ゴーストティー",
+    "cls": "製品名"
+  },
+  {
+    "written": "Bazel",
+    "reading": "ベーゼル",
+    "cls": "製品名"
+  },
+  {
+    "written": "Bazel",
+    "reading": "バゼル",
+    "cls": "製品名"
+  },
+  {
+    "written": "vinext",
+    "reading": "ヴィネクスト",
+    "cls": "製品名"
+  },
+  {
+    "written": "Vite",
+    "reading": "ヴィート",
+    "cls": "製品名"
+  },
+  {
+    "written": "Vite",
+    "reading": "ビート",
+    "cls": "製品名"
+  },
+  {
+    "written": "git-wt",
+    "reading": "ギットダブリューティー",
+    "cls": "製品名"
+  },
+  {
+    "written": "ryoppippi",
+    "reading": "リョウピッピ",
+    "cls": "名前"
+  },
+  {
+    "written": "sosukesuzuki",
+    "reading": "ソウスケスズキ",
+    "cls": "名前"
+  },
+  {
+    "written": "mash",
+    "reading": "マッシュ",
+    "cls": "名前"
+  },
+  {
+    "written": "k1LoW",
+    "reading": "ケイワンエルオー",
+    "cls": "名前"
+  },
+  {
+    "written": "ストリートファイター6",
+    "reading": "ストリートファイターシックス",
+    "cls": "製品名"
+  },
+  {
+    "written": "SF6",
+    "reading": "エスエフシックス",
+    "cls": "製品名"
+  },
+  {
+    "written": "SF6",
+    "reading": "エスエフロク",
+    "cls": "製品名"
+  },
+  {
+    "written": "スト6",
+    "reading": "ストロク",
+    "cls": "製品名"
+  },
+  {
+    "written": "ジュリ",
+    "reading": "ジュリ",
+    "cls": "名前"
+  },
+  {
+    "written": "Nephew",
+    "reading": "ネフュー",
+    "cls": "名前"
+  },
+  {
+    "written": "ふ~ど",
+    "reading": "ふーど",
+    "cls": "名前"
+  },
+  {
+    "written": "ときど",
+    "reading": "ときど",
+    "cls": "名前"
+  },
+  {
+    "written": "カワノ",
+    "reading": "カワノ",
+    "cls": "名前"
+  },
+  {
+    "written": "CAPCOM",
+    "reading": "カプコン",
+    "cls": "会社名"
+  },
+  {
+    "written": "CAPCOMCUP12",
+    "reading": "カプコンカップトゥエルブ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "CAPCOMCUP",
+    "reading": "カプコンカップ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "XIAOHAI",
+    "reading": "シャオハイ",
+    "cls": "名前"
+  },
+  {
+    "written": "BLAZ",
+    "reading": "ブレイズ",
+    "cls": "名前"
+  },
+  {
+    "written": "LESHAR",
+    "reading": "レシャール",
+    "cls": "名前"
+  },
+  {
+    "written": "HIGUCHI",
+    "reading": "ヒグチ",
+    "cls": "名前"
+  },
+  {
+    "written": "DRX",
+    "reading": "ディーアールエックス",
+    "cls": "会社名"
+  },
+  {
+    "written": "FALCONS",
+    "reading": "ファルコンズ",
+    "cls": "会社名"
+  },
+  {
+    "written": "REJECT",
+    "reading": "リジェクト",
+    "cls": "会社名"
+  },
+  {
+    "written": "ZETADIVISION",
+    "reading": "ゼータディビジョン",
+    "cls": "会社名"
+  },
+  {
+    "written": "2GAME",
+    "reading": "ツーゲーム",
+    "cls": "会社名"
+  },
+  {
+    "written": "Metafy",
+    "reading": "メタファイ",
+    "cls": "製品名"
+  },
+  {
+    "written": "モンスターハンターワイルズ",
+    "reading": "モンスターハンターワイルズ",
+    "cls": "製品名"
+  },
+  {
+    "written": "雀魂",
+    "reading": "じゃんたま",
+    "cls": "製品名"
+  },
+  {
+    "written": "Vシフト",
+    "reading": "ブイシフト",
+    "cls": "製品名"
+  },
+  {
+    "written": "Vシフトブレイク",
+    "reading": "ブイシフトブレイク",
+    "cls": "製品名"
+  },
+  {
+    "written": "ハメコ",
+    "reading": "ハメコ",
+    "cls": "名前"
+  },
+  {
+    "written": "geckotang",
+    "reading": "ゲッコータン",
+    "cls": "名前"
+  },
+  {
+    "written": "yui_tang",
+    "reading": "ユイタン",
+    "cls": "名前"
+  },
+  {
+    "written": "Ossan.fm",
+    "reading": "オッサンエフエム",
+    "cls": "製品名"
+  },
+  {
+    "written": "キマグレエフエム",
+    "reading": "キマグレエフエム",
+    "cls": "製品名"
+  },
+  {
+    "written": "LISTEN",
+    "reading": "リッスン",
+    "cls": "製品名"
+  },
+  {
+    "written": "Overcast",
+    "reading": "オーバーキャスト",
+    "cls": "製品名"
+  },
+  {
+    "written": "PocketCasts",
+    "reading": "ポケットキャスツ",
+    "cls": "製品名"
+  },
+  {
+    "written": "radiko",
+    "reading": "ラジコ",
+    "cls": "製品名"
+  },
+  {
+    "written": "Rebuild",
+    "reading": "リビルド",
+    "cls": "製品名"
+  },
+  {
+    "written": "TailwindCSS",
+    "reading": "テイルウィンドシーエスエス",
+    "cls": "製品名"
+  },
+  {
+    "written": "TailwindCSS",
+    "reading": "テイルウィンド",
+    "cls": "製品名"
+  },
+  {
+    "written": "Hono",
+    "reading": "ホノ",
+    "cls": "製品名"
+  },
+  {
+    "written": "Envoy",
+    "reading": "エンボイ",
+    "cls": "製品名"
+  },
+  {
+    "written": "Terraform",
+    "reading": "テラフォーム",
+    "cls": "製品名"
+  },
+  {
+    "written": "Flutter",
+    "reading": "フラッター",
+    "cls": "製品名"
+  },
+  {
+    "written": "Cursor",
+    "reading": "カーソル",
+    "cls": "製品名"
+  },
+  {
+    "written": "Cursor",
+    "reading": "カーサー",
+    "cls": "製品名"
+  },
+  {
+    "written": "ChatGPT",
+    "reading": "チャットジーピーティー",
+    "cls": "製品名"
+  },
+  {
+    "written": "Claude",
+    "reading": "クロード",
+    "cls": "製品名"
+  },
+  {
+    "written": "ClaudeCode",
+    "reading": "クロードコード",
+    "cls": "製品名"
+  },
+  {
+    "written": "Obsidian",
+    "reading": "オブシディアン",
+    "cls": "製品名"
+  },
+  {
+    "written": "Emacs",
+    "reading": "イーマックス",
+    "cls": "製品名"
+  },
+  {
+    "written": "Emacs",
+    "reading": "エマックス",
+    "cls": "製品名"
+  },
+  {
+    "written": "Vim",
+    "reading": "ヴィム",
+    "cls": "製品名"
+  },
+  {
+    "written": "vim-jp",
+    "reading": "ヴィムジェーピー",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "vim-jpラジオ",
+    "reading": "ヴィムジェーピーラジオ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "xyzzy",
+    "reading": "ザイジー",
+    "cls": "製品名"
+  },
+  {
+    "written": "tmux",
+    "reading": "ティーマックス",
+    "cls": "製品名"
+  },
+  {
+    "written": "tmux",
+    "reading": "タムックス",
+    "cls": "製品名"
+  },
+  {
+    "written": "WezTerm",
+    "reading": "ウェズターム",
+    "cls": "製品名"
+  },
+  {
+    "written": "fzf",
+    "reading": "エフゼット",
+    "cls": "製品名"
+  },
+  {
+    "written": "peco",
+    "reading": "ペコ",
+    "cls": "製品名"
+  },
+  {
+    "written": "chezmoi",
+    "reading": "チェズモイ",
+    "cls": "製品名"
+  },
+  {
+    "written": "zsh",
+    "reading": "ズィーシェル",
+    "cls": "製品名"
+  },
+  {
+    "written": "zsh",
+    "reading": "ゼッシュ",
+    "cls": "製品名"
+  },
+  {
+    "written": "zplug",
+    "reading": "ゼットプラグ",
+    "cls": "製品名"
+  },
+  {
+    "written": "yabai",
+    "reading": "ヤバイ",
+    "cls": "製品名"
+  },
+  {
+    "written": "AeroSpace",
+    "reading": "エアロスペース",
+    "cls": "製品名"
+  },
+  {
+    "written": "yashiki",
+    "reading": "ヤシキ",
+    "cls": "製品名"
+  },
+  {
+    "written": "dwm",
+    "reading": "ディーダブリューエム",
+    "cls": "製品名"
+  },
+  {
+    "written": "suckless",
+    "reading": "サックレス",
+    "cls": "製品名"
+  },
+  {
+    "written": "shogun",
+    "reading": "ショーグン",
+    "cls": "製品名"
+  },
+  {
+    "written": "multi-agent-shogun",
+    "reading": "マルチエージェントショーグン",
+    "cls": "製品名"
+  },
+  {
+    "written": "Pixel10ProFold",
+    "reading": "ピクセルテンプロフォールド",
+    "cls": "製品名"
+  },
+  {
+    "written": "Google",
+    "reading": "グーグル",
+    "cls": "会社名"
+  },
+  {
+    "written": "Microsoft",
+    "reading": "マイクロソフト",
+    "cls": "会社名"
+  },
+  {
+    "written": "Microsoft365",
+    "reading": "マイクロソフトサンロクゴ",
+    "cls": "製品名"
+  },
+  {
+    "written": "TaskMD",
+    "reading": "タスクエムディー",
+    "cls": "製品名"
+  },
+  {
+    "written": "TaskMDShelf",
+    "reading": "タスクエムディーシェルフ",
+    "cls": "製品名"
+  },
+  {
+    "written": "site2skill",
+    "reading": "サイトツースキル",
+    "cls": "製品名"
+  },
+  {
+    "written": "Nani",
+    "reading": "ナニ",
+    "cls": "製品名"
+  },
+  {
+    "written": "resetterlist",
+    "reading": "リセッターリスト",
+    "cls": "製品名"
+  },
+  {
+    "written": "リセッターリスト",
+    "reading": "リセッターリスト",
+    "cls": "製品名"
+  },
+  {
+    "written": "Kaori",
+    "reading": "カオリ",
+    "cls": "名前"
+  },
+  {
+    "written": "Songmu",
+    "reading": "ソングム",
+    "cls": "名前"
+  },
+  {
+    "written": "ryuzee",
+    "reading": "リュウジー",
+    "cls": "名前"
+  },
+  {
+    "written": "syossan",
+    "reading": "ショウサン",
+    "cls": "名前"
+  },
+  {
+    "written": "tadsan",
+    "reading": "タッドサン",
+    "cls": "名前"
+  },
+  {
+    "written": "tomoyaton",
+    "reading": "トモヤトン",
+    "cls": "名前"
+  },
+  {
+    "written": "tomoya",
+    "reading": "トモヤ",
+    "cls": "名前"
+  },
+  {
+    "written": "typester",
+    "reading": "タイプエスター",
+    "cls": "名前"
+  },
+  {
+    "written": "ninjinkun",
+    "reading": "ニンジンクン",
+    "cls": "名前"
+  },
+  {
+    "written": "kenjiskywalker",
+    "reading": "ケンジスカイウォーカー",
+    "cls": "名前"
+  },
+  {
+    "written": "moznion",
+    "reading": "モズニオン",
+    "cls": "名前"
+  },
+  {
+    "written": "pyama86",
+    "reading": "ピャマ",
+    "cls": "名前"
+  },
+  {
+    "written": "goccy",
+    "reading": "ゴッチー",
+    "cls": "名前"
+  },
+  {
+    "written": "tenntenn",
+    "reading": "テンテン",
+    "cls": "名前"
+  },
+  {
+    "written": "tokuhirom",
+    "reading": "トクヒロム",
+    "cls": "名前"
+  },
+  {
+    "written": "miyagawa",
+    "reading": "ミヤガワ",
+    "cls": "名前"
+  },
+  {
+    "written": "宮川達彦",
+    "reading": "みやがわたつひこ",
+    "cls": "名前"
+  },
+  {
+    "written": "yusukebe",
+    "reading": "ユウスケベ",
+    "cls": "名前"
+  },
+  {
+    "written": "t_wada",
+    "reading": "ワダ",
+    "cls": "名前"
+  },
+  {
+    "written": "fukamachi",
+    "reading": "フカマチ",
+    "cls": "名前"
+  },
+  {
+    "written": "acidlemon",
+    "reading": "アシッドレモン",
+    "cls": "名前"
+  },
+  {
+    "written": "mizchi",
+    "reading": "ミズチ",
+    "cls": "名前"
+  },
+  {
+    "written": "a_matsuda",
+    "reading": "マツダ",
+    "cls": "名前"
+  },
+  {
+    "written": "joker1007",
+    "reading": "ジョーカー",
+    "cls": "名前"
+  },
+  {
+    "written": "katzchang",
+    "reading": "カッツチャン",
+    "cls": "名前"
+  },
+  {
+    "written": "nitro_idiot",
+    "reading": "ニトロイディオット",
+    "cls": "名前"
+  },
+  {
+    "written": "hokkaidopm",
+    "reading": "ホッカイドウピーエム",
+    "cls": "名前"
+  },
+  {
+    "written": "amachang",
+    "reading": "アマチャン",
+    "cls": "名前"
+  },
+  {
+    "written": "lambdalisue",
+    "reading": "ラムダリスー",
+    "cls": "名前"
+  },
+  {
+    "written": "mattn",
+    "reading": "マットン",
+    "cls": "名前"
+  },
+  {
+    "written": "onk",
+    "reading": "オンク",
+    "cls": "名前"
+  },
+  {
+    "written": "Hatena",
+    "reading": "はてな",
+    "cls": "会社名"
+  },
+  {
+    "written": "はてな",
+    "reading": "はてな",
+    "cls": "会社名"
+  },
+  {
+    "written": "Songmu/bin",
+    "reading": "ソングムビン",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "町田.pm",
+    "reading": "マチダピーエム",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "hachioji.pm",
+    "reading": "ハチオジピーエム",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "kitaku.dev",
+    "reading": "キタクドットデブ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "YAPCFukuoka",
+    "reading": "ヤップシーフクオカ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "YAPCAsia",
+    "reading": "ヤップシーエイジア",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "Plack",
+    "reading": "プラック",
+    "cls": "製品名"
+  },
+  {
+    "written": "PSGI",
+    "reading": "ピーエスジーアイ",
+    "cls": "製品名"
+  },
+  {
+    "written": "Perl",
+    "reading": "パール",
+    "cls": "製品名"
+  },
+  {
+    "written": "PHP",
+    "reading": "ピーエイチピー",
+    "cls": "製品名"
+  },
+  {
+    "written": "Ruby",
+    "reading": "ルビー",
+    "cls": "製品名"
+  },
+  {
+    "written": "Haskell",
+    "reading": "ハスケル",
+    "cls": "製品名"
+  },
+  {
+    "written": "Lisp",
+    "reading": "リスプ",
+    "cls": "製品名"
+  },
+  {
+    "written": "Clack",
+    "reading": "クラック",
+    "cls": "製品名"
+  },
+  {
+    "written": "Flask",
+    "reading": "フラスク",
+    "cls": "製品名"
+  },
+  {
+    "written": "Rabbit",
+    "reading": "ラビット",
+    "cls": "製品名"
+  },
+  {
+    "written": "Flickr",
+    "reading": "フリッカー",
+    "cls": "製品名"
+  },
+  {
+    "written": "Plagger",
+    "reading": "プラガー",
+    "cls": "製品名"
+  },
+  {
+    "written": "Subversion",
+    "reading": "サブバージョン",
+    "cls": "製品名"
+  },
+  {
+    "written": "ApacheSubversion",
+    "reading": "アパッチサブバージョン",
+    "cls": "製品名"
+  },
+  {
+    "written": "Keybase",
+    "reading": "キーベース",
+    "cls": "製品名"
+  },
+  {
+    "written": "Notion",
+    "reading": "ノーション",
+    "cls": "製品名"
+  },
+  {
+    "written": "Cambly",
+    "reading": "キャンブリー",
+    "cls": "製品名"
+  },
+  {
+    "written": "Node.js",
+    "reading": "ノードジェーエス",
+    "cls": "製品名"
+  },
+  {
+    "written": "Next.js",
+    "reading": "ネクストジェーエス",
+    "cls": "製品名"
+  },
+  {
+    "written": "Markdown",
+    "reading": "マークダウン",
+    "cls": "製品名"
+  },
+  {
+    "written": "CircleCI",
+    "reading": "サークルシーアイ",
+    "cls": "製品名"
+  },
+  {
+    "written": "MySQL",
+    "reading": "マイエスキューエル",
+    "cls": "製品名"
+  },
+  {
+    "written": "Linux",
+    "reading": "リナックス",
+    "cls": "製品名"
+  },
+  {
+    "written": "Windows",
+    "reading": "ウィンドウズ",
+    "cls": "製品名"
+  },
+  {
+    "written": "macOS",
+    "reading": "マックオーエス",
+    "cls": "製品名"
+  },
+  {
+    "written": "Mac",
+    "reading": "マック",
+    "cls": "製品名"
+  },
+  {
+    "written": "iOS",
+    "reading": "アイオーエス",
+    "cls": "製品名"
+  },
+  {
+    "written": "PlayStation",
+    "reading": "プレイステーション",
+    "cls": "製品名"
+  },
+  {
+    "written": "Nintendo",
+    "reading": "ニンテンドー",
+    "cls": "会社名"
+  },
+  {
+    "written": "ニンテンドースイッチ",
+    "reading": "ニンテンドースイッチ",
+    "cls": "製品名"
+  },
+  {
+    "written": "Pikmin",
+    "reading": "ピクミン",
+    "cls": "製品名"
+  },
+  {
+    "written": "ピクミン4",
+    "reading": "ピクミンヨン",
+    "cls": "製品名"
+  },
+  {
+    "written": "PikminBloom",
+    "reading": "ピクミンブルーム",
+    "cls": "製品名"
+  },
+  {
+    "written": "マリオカートワールド",
+    "reading": "マリオカートワールド",
+    "cls": "製品名"
+  },
+  {
+    "written": "TheLastofUs",
+    "reading": "ザラストオブアス",
+    "cls": "製品名"
+  },
+  {
+    "written": "DEATHSTRANDING2",
+    "reading": "デスストランディングツー",
+    "cls": "製品名"
+  },
+  {
+    "written": "風来のシレン2",
+    "reading": "フーライノシレンツー",
+    "cls": "製品名"
+  },
+  {
+    "written": "MOTHER2",
+    "reading": "マザーツー",
+    "cls": "製品名"
+  },
+  {
+    "written": "スーパーロボット大戦",
+    "reading": "スーパーロボットタイセン",
+    "cls": "製品名"
+  },
+  {
+    "written": "キングダム",
+    "reading": "キングダム",
+    "cls": "製品名"
+  },
+  {
+    "written": "蒼天航路",
+    "reading": "ソウテンコウロ",
+    "cls": "製品名"
+  },
+  {
+    "written": "銀英伝",
+    "reading": "ギンエイデン",
+    "cls": "製品名"
+  },
+  {
+    "written": "銀河英雄伝説",
+    "reading": "ギンガエイユウデンセツ",
+    "cls": "製品名"
+  },
+  {
+    "written": "三国志",
+    "reading": "サンゴクシ",
+    "cls": "製品名"
+  },
+  {
+    "written": "ベルセルク",
+    "reading": "ベルセルク",
+    "cls": "製品名"
+  },
+  {
+    "written": "HUNTERxHUNTER",
+    "reading": "ハンターハンター",
+    "cls": "製品名"
+  },
+  {
+    "written": "BLUEGIANT",
+    "reading": "ブルージャイアント",
+    "cls": "製品名"
+  },
+  {
+    "written": "Netflix",
+    "reading": "ネットフリックス",
+    "cls": "会社名"
+  },
+  {
+    "written": "Amazon",
+    "reading": "アマゾン",
+    "cls": "会社名"
+  },
+  {
+    "written": "Booking.com",
+    "reading": "ブッキングドットコム",
+    "cls": "会社名"
+  },
+  {
+    "written": "DMM英会話",
+    "reading": "ディーエムエムエイカイワ",
+    "cls": "製品名"
+  },
+  {
+    "written": "Dwango",
+    "reading": "ドワンゴ",
+    "cls": "会社名"
+  },
+  {
+    "written": "LiveDwangoReader",
+    "reading": "ライブドアリーダー",
+    "cls": "製品名"
+  },
+  {
+    "written": "ライブドア",
+    "reading": "ライブドア",
+    "cls": "会社名"
+  },
+  {
+    "written": "MIXI",
+    "reading": "ミクシィ",
+    "cls": "会社名"
+  },
+  {
+    "written": "IVRy",
+    "reading": "アイブリー",
+    "cls": "会社名"
+  },
+  {
+    "written": "TOKYOFM",
+    "reading": "トウキョウエフエム",
+    "cls": "会社名"
+  },
+  {
+    "written": "シャララカンパニー",
+    "reading": "シャララカンパニー",
+    "cls": "会社名"
+  },
+  {
+    "written": "Findy",
+    "reading": "ファインディ",
+    "cls": "会社名"
+  },
+  {
+    "written": "KDDI",
+    "reading": "ケイディーディーアイ",
+    "cls": "会社名"
+  },
+  {
+    "written": "NTT",
+    "reading": "エヌティーティー",
+    "cls": "会社名"
+  },
+  {
+    "written": "HashiCorp",
+    "reading": "ハシコープ",
+    "cls": "会社名"
+  },
+  {
+    "written": "Cloudflare",
+    "reading": "クラウドフレア",
+    "cls": "会社名"
+  },
+  {
+    "written": "KojimaProductions",
+    "reading": "コジマプロダクションズ",
+    "cls": "会社名"
+  },
+  {
+    "written": "SREKaigi",
+    "reading": "エスアールイーカイギ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "SRE",
+    "reading": "エスアールイー",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "RSGT",
+    "reading": "アールエスジーティー",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "RSGT2026",
+    "reading": "アールエスジーティーニセンニジュウロク",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "RubyKaigi",
+    "reading": "ルビーカイギ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "builderscon",
+    "reading": "ビルダーズコン",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "Hackathon",
+    "reading": "ハッカソン",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "Scrum",
+    "reading": "スクラム",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "DevOps",
+    "reading": "デブオプス",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "Adventar",
+    "reading": "アドベンタ",
+    "cls": "製品名"
+  },
+  {
+    "written": "OSS",
+    "reading": "オーエスエス",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "AI",
+    "reading": "エーアイ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "RSS",
+    "reading": "アールエスエス",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "2ch",
+    "reading": "ニチャンネル",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "MonaOS",
+    "reading": "モナオーエス",
+    "cls": "製品名"
+  },
+  {
+    "written": "ODAGIRI",
+    "reading": "オダギリ",
+    "cls": "名前"
+  },
+  {
+    "written": "Ossan",
+    "reading": "オッサン",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "Portland",
+    "reading": "ポートランド",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "オレゴン",
+    "reading": "オレゴン",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "オランダ",
+    "reading": "オランダ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "福岡",
+    "reading": "フクオカ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "Sugamo",
+    "reading": "スガモ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "Kaigi",
+    "reading": "カイギ",
+    "cls": "固有名詞"
+  }
+]

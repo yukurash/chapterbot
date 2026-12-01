@@ -1,0 +1,61 @@
+{
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "Xフォロワー急増と近況トーク",
+      "needs_review": []
+    },
+    {
+      "start": 119.0,
+      "title": "番組紹介とゲストのkawasyさん（kawasy）",
+      "needs_review": []
+    },
+    {
+      "start": 448.0,
+      "title": "AI利用レギュレーションとハーネス開発の経緯",
+      "needs_review": []
+    },
+    {
+      "start": 794.0,
+      "title": "他チームの無人ハーネスとアプローチ",
+      "needs_review": []
+    },
+    {
+      "start": 1051.0,
+      "title": "kawasyさんの準備編ブログとPR公開準備",
+      "needs_review": []
+    },
+    {
+      "start": 1112.0,
+      "title": "品質チェックと評価・実験管理の重要性",
+      "needs_review": []
+    },
+    {
+      "start": 1329.0,
+      "title": "自然言語ルールの肥大化と矛盾の問題",
+      "needs_review": []
+    },
+    {
+      "start": 1467.0,
+      "title": "ISUCON本選のベンチ負荷とトラブル",
+      "needs_review": []
+    }
+  ],
+  "stats": {
+    "calls": 6,
+    "input_tokens": 149310,
+    "output_tokens": 5781,
+    "cost_usd": 0.019433820000000004,
+    "last_call_seconds": 10.40599999999904,
+    "titles": [
+      "Xフォロワー急増と近況トーク",
+      "番組紹介とゲストのkawasyさん（kawasy）",
+      "AI利用レギュレーションとハーネス開発の経緯",
+      "他チームの無人ハーネスとアプローチ",
+      "kawasyさんの準備編ブログとPR公開準備",
+      "品質チェックと評価・実験管理の重要性",
+      "自然言語ルールの肥大化と矛盾の問題",
+      "ISUCON本選のベンチ負荷とトラブル"
+    ]
+  }
+}

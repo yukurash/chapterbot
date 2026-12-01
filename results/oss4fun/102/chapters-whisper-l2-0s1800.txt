@@ -1,0 +1,6 @@
+0:00 スマートグラス「Even Realities」の購入と使用感
+12:01 LLMのコンテキスト管理とDevin Fusion
+18:01 GitHub Copilotのオートモデル選択とHydra
+20:00 DevinのSWE-1.7とパレート最適なモデル
+23:22 MicrosoftのMAIなど自社モデル開発の動き
+26:20 10Xの会社紹介とデータエンジニアの活動

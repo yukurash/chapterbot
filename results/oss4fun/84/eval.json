@@ -1,0 +1,61 @@
+{
+  "amivoice-l2": {
+    "boundary": {
+      "precision": 0.6,
+      "recall": 0.75,
+      "f1": 0.6666666666666665,
+      "median_offset": 3.5,
+      "matched": 6,
+      "predicted": 10,
+      "reference": 8
+    },
+    "nouns": {
+      "reference": [
+        "Acme",
+        "Go",
+        "Plan 9"
+      ],
+      "in_transcript": [
+        "Go",
+        "Plan 9"
+      ],
+      "in_headings": [
+        "Acme",
+        "Go",
+        "Plan 9"
+      ],
+      "transcript_rate": 0.6666666666666666,
+      "heading_rate": 1.0,
+      "hand_checked": true,
+      "unchecked": [
+        "Acme"
+      ]
+    },
+    "edit": {
+      "lines_added": 2,
+      "lines_deleted": 4,
+      "lines_modified": 7,
+      "char_edits": 139
+    },
+    "llm": {
+      "calls": 13,
+      "input_tokens": 319822,
+      "output_tokens": 9035,
+      "cost_usd": 0.03719713,
+      "last_call_seconds": 6.561999999998079,
+      "titles": [
+        "Plan 9の概要とGoとの共通点",
+        "Plan 9で動くツールとGo移植の話",
+        "Google CloudでのPlan 9運用と3台構成",
+        "Plan 9を使い始めたきっかけ『UNIXという考え方』",
+        "パソコン工房で部品を揃えPlan 9機を自作",
+        "現在の普段使いPCとGoogleドキュメント",
+        "Plan 9はすべてファイル、9Pの仕組み",
+        "Plan 9の現状と財団・寄付による継続",
+        "Acmeエディタの特徴：すべてがテキスト",
+        "Acmeのエディター拡張の仕組み（Russ Cox氏）",
+        "締めの感想と他プロジェクトの告知"
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "Plan 9とは何か：UNIXの次の system",
+      "needs_review": []
+    },
+    {
+      "start": 400.0,
+      "title": "Plan 9由来のCSPと並行処理",
+      "needs_review": []
+    },
+    {
+      "start": 511.0,
+      "title": "Plan 9で動くツールと移植状況",
+      "needs_review": []
+    },
+    {
+      "start": 758.0,
+      "title": "Google CloudでのPlan 9運用と3台構成",
+      "needs_review": []
+    },
+    {
+      "start": 1103.0,
+      "title": "Plan 9を使い始めたきっかけ",
+      "needs_review": []
+    },
+    {
+      "start": 1399.0,
+      "title": "パソコン工房で部品を揃え自作機で起動",
+      "needs_review": []
+    },
+    {
+      "start": 1511.0,
+      "title": "大学時代のノートPCでUNIXに挑戦",
+      "needs_review": []
+    }
+  ],
+  "stats": {
+    "calls": 6,
+    "input_tokens": 147589,
+    "output_tokens": 5053,
+    "cost_usd": 0.018725620000000002,
+    "last_call_seconds": 11.656999999999243,
+    "titles": [
+      "Plan 9とは何か：UNIXの次の system",
+      "Plan 9由来のCSPと並行処理",
+      "Plan 9で動くツールと移植状況",
+      "Google CloudでのPlan 9運用と3台構成",
+      "Plan 9を使い始めたきっかけ",
+      "パソコン工房で部品を揃え自作機で起動",
+      "大学時代のノートPCでUNIXに挑戦"
+    ]
+  }
+}

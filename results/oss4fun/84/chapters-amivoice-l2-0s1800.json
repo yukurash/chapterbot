@@ -1,0 +1,43 @@
+{
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "Plan9とは：UNIXの次を目指したOS",
+      "needs_review": []
+    },
+    {
+      "start": 758.0,
+      "title": "Google CloudでのPlan9運用と3台構成",
+      "needs_review": []
+    },
+    {
+      "start": 1103.0,
+      "title": "Plan9を使い始めたきっかけ（『UNIXという考え方』）",
+      "needs_review": []
+    },
+    {
+      "start": 1399.0,
+      "title": "パソコン工房で自作機を組みPlan9を起動",
+      "needs_review": []
+    },
+    {
+      "start": 1511.0,
+      "title": "大学時代のデュアルブートとUNIXへの苦戦",
+      "needs_review": []
+    }
+  ],
+  "stats": {
+    "calls": 6,
+    "input_tokens": 147510,
+    "output_tokens": 4365,
+    "cost_usd": 0.01836582,
+    "last_call_seconds": 9.531999999999243,
+    "titles": [
+      "Plan9とは：UNIXの次を目指したOS",
+      "Google CloudでのPlan9運用と3台構成",
+      "Plan9を使い始めたきっかけ（『UNIXという考え方』）",
+      "パソコン工房で自作機を組みPlan9を起動",
+      "大学時代のデュアルブートとUNIXへの苦戦"
+    ]
+  }
+}

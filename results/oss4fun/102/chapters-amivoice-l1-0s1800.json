@@ -1,0 +1,45 @@
+{
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "スマートグラス「Even G1」の購入と比較検討",
+      "needs_review": []
+    },
+    {
+      "start": 436.0,
+      "title": "Even G1の用途：翻訳・介護記録・予定表示",
+      "needs_review": []
+    },
+    {
+      "start": 718.0,
+      "title": "Devin Fusion：高性能モデルと低コストモデルの使い分け",
+      "needs_review": [
+        "Fusion"
+      ]
+    },
+    {
+      "start": 1365.0,
+      "title": "各社の自社コーディングモデル開発の動向",
+      "needs_review": []
+    },
+    {
+      "start": 1578.0,
+      "title": "現在の会社でのデータエンジニアの活動",
+      "needs_review": []
+    }
+  ],
+  "stats": {
+    "calls": 6,
+    "input_tokens": 149471,
+    "output_tokens": 3926,
+    "cost_usd": 0.01603508,
+    "last_call_seconds": 8.343999999997322,
+    "titles": [
+      "スマートグラス「Even G1」の購入と比較検討",
+      "Even G1の用途：翻訳・介護記録・予定表示",
+      "Devin Fusion：高性能モデルと低コストモデルの使い分け",
+      "各社の自社コーディングモデル開発の動向",
+      "現在の会社でのデータエンジニアの活動"
+    ]
+  }
+}

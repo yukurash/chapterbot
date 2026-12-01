@@ -1,0 +1,39 @@
+{
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "AI時代のOSSメンテナンスをめぐる対談",
+      "needs_review": []
+    },
+    {
+      "start": 798.0,
+      "title": "ghqのオルタナティブと継続メンテナンス",
+      "needs_review": []
+    },
+    {
+      "start": 1280.0,
+      "title": "新ツールをOSSとして公開するかの選択肢",
+      "needs_review": []
+    },
+    {
+      "start": 1631.0,
+      "title": "最近のメンテナー間の揉め事と信頼性の難しさ",
+      "needs_review": [
+        "メンテナー"
+      ]
+    }
+  ],
+  "stats": {
+    "calls": 6,
+    "input_tokens": 149060,
+    "output_tokens": 3146,
+    "cost_usd": 0.018066320000000004,
+    "last_call_seconds": 9.514999999999418,
+    "titles": [
+      "AI時代のOSSメンテナンスをめぐる対談",
+      "ghqのオルタナティブと継続メンテナンス",
+      "新ツールをOSSとして公開するかの選択肢",
+      "最近のメンテナー間の揉め事と信頼性の難しさ"
+    ]
+  }
+}

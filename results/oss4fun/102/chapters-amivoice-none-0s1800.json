@@ -1,0 +1,59 @@
+{
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "スマートグラス「Even Realities G1」の購入",
+      "needs_review": []
+    },
+    {
+      "start": 376.0,
+      "title": "G1の用途：翻訳・介護記録・予定表示",
+      "needs_review": []
+    },
+    {
+      "start": 524.0,
+      "title": "リング操作と録音・カメラへの周囲の目",
+      "needs_review": []
+    },
+    {
+      "start": 657.0,
+      "title": "買い切りと事業継続性、G2のAI機能",
+      "needs_review": [
+        "G2"
+      ]
+    },
+    {
+      "start": 738.0,
+      "title": "LLMのコンテキスト制御とDevin Fusion",
+      "needs_review": [
+        "Fusion"
+      ]
+    },
+    {
+      "start": 1406.0,
+      "title": "大手各社の自社モデル開発とMicrosoft MAI",
+      "needs_review": []
+    },
+    {
+      "start": 1578.0,
+      "title": "所属会社とデータエンジニアの業務",
+      "needs_review": []
+    }
+  ],
+  "stats": {
+    "calls": 6,
+    "input_tokens": 149560,
+    "output_tokens": 5569,
+    "cost_usd": 0.01937782,
+    "last_call_seconds": 8.937000000001717,
+    "titles": [
+      "スマートグラス「Even Realities G1」の購入",
+      "G1の用途：翻訳・介護記録・予定表示",
+      "リング操作と録音・カメラへの周囲の目",
+      "買い切りと事業継続性、G2のAI機能",
+      "LLMのコンテキスト制御とDevin Fusion",
+      "大手各社の自社モデル開発とMicrosoft MAI",
+      "所属会社とデータエンジニアの業務"
+    ]
+  }
+}

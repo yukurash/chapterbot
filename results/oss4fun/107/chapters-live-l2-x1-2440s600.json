@@ -1,0 +1,28 @@
+{
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "ISUCONのエージェントハーネスを公開すべきか",
+      "needs_review": []
+    },
+    {
+      "start": 573.0,
+      "title": "番組の告知・お便りのお願い",
+      "needs_review": []
+    }
+  ],
+  "stats": {
+    "calls": 2,
+    "input_tokens": 49706,
+    "output_tokens": 1097,
+    "cost_usd": 0.006050140000000001,
+    "last_call_seconds": 9.687999999998283,
+    "titles": [
+      "ISUCONのエージェントハーネスを公開すべきか",
+      "番組の告知・お便りのお願い"
+    ]
+  },
+  "latency": 19.156999999999243,
+  "audio_end_at": 600.0,
+  "ready_at": 619.1569999999992
+}

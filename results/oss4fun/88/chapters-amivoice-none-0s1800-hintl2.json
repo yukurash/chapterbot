@@ -1,0 +1,31 @@
+{
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "AI時代のOSS開発とメンテナンス",
+      "needs_review": []
+    },
+    {
+      "start": 798.0,
+      "title": "ghqのオルタナティブと用途に合わせたフォーク",
+      "needs_review": []
+    },
+    {
+      "start": 1200.0,
+      "title": "OSSのメンテナンス疲れとアーカイブ問題",
+      "needs_review": []
+    }
+  ],
+  "stats": {
+    "calls": 6,
+    "input_tokens": 156090,
+    "output_tokens": 4181,
+    "cost_usd": 0.01998982,
+    "last_call_seconds": 7.01600000000326,
+    "titles": [
+      "AI時代のOSS開発とメンテナンス",
+      "ghqのオルタナティブと用途に合わせたフォーク",
+      "OSSのメンテナンス疲れとアーカイブ問題"
+    ]
+  }
+}

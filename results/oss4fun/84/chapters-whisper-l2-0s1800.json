@@ -1,0 +1,59 @@
+{
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "Plan 9とは：UNIXの次を目指したOS",
+      "needs_review": []
+    },
+    {
+      "start": 523.0,
+      "title": "Plan 9で動くGo製ツールの現状",
+      "needs_review": [
+        "9"
+      ]
+    },
+    {
+      "start": 741.0,
+      "title": "Plan 9の運用：Google Cloud上の3台構成",
+      "needs_review": []
+    },
+    {
+      "start": 960.0,
+      "title": "Plan 9のフォーク：Nine LegacyとNine Front",
+      "needs_review": []
+    },
+    {
+      "start": 1102.0,
+      "title": "Plan 9を使い始めたきっかけ：UNIXという考え方",
+      "needs_review": []
+    },
+    {
+      "start": 1464.0,
+      "title": "Windowsを捨ててPlan 9専用環境に",
+      "needs_review": [
+        "9"
+      ]
+    },
+    {
+      "start": 1765.0,
+      "title": "普段使いのPCはArch Linux",
+      "needs_review": []
+    }
+  ],
+  "stats": {
+    "calls": 6,
+    "input_tokens": 147338,
+    "output_tokens": 5634,
+    "cost_usd": 0.01896592,
+    "last_call_seconds": 8.186999999999898,
+    "titles": [
+      "Plan 9とは：UNIXの次を目指したOS",
+      "Plan 9で動くGo製ツールの現状",
+      "Plan 9の運用：Google Cloud上の3台構成",
+      "Plan 9のフォーク：Nine LegacyとNine Front",
+      "Plan 9を使い始めたきっかけ：UNIXという考え方",
+      "Windowsを捨ててPlan 9専用環境に",
+      "普段使いのPCはArch Linux"
+    ]
+  }
+}

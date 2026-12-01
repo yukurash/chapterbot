@@ -1,0 +1,79 @@
+{
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "Plan 9の概要とGoとの共通点",
+      "needs_review": []
+    },
+    {
+      "start": 515.0,
+      "title": "Plan 9で動くツールとGo移植の話",
+      "needs_review": []
+    },
+    {
+      "start": 758.0,
+      "title": "Google CloudでのPlan 9運用と3台構成",
+      "needs_review": []
+    },
+    {
+      "start": 1103.0,
+      "title": "Plan 9を使い始めたきっかけ『UNIXという考え方』",
+      "needs_review": []
+    },
+    {
+      "start": 1399.0,
+      "title": "パソコン工房で部品を揃えPlan 9機を自作",
+      "needs_review": []
+    },
+    {
+      "start": 1770.0,
+      "title": "現在の普段使いPCとGoogleドキュメント",
+      "needs_review": []
+    },
+    {
+      "start": 1859.0,
+      "title": "Plan 9はすべてファイル、9Pの仕組み",
+      "needs_review": []
+    },
+    {
+      "start": 2400.0,
+      "title": "Plan 9の現状と財団・寄付による継続",
+      "needs_review": []
+    },
+    {
+      "start": 2719.0,
+      "title": "Acmeエディタの特徴：すべてがテキスト",
+      "needs_review": []
+    },
+    {
+      "start": 3060.0,
+      "title": "Acmeのエディター拡張の仕組み（Russ Cox氏）",
+      "needs_review": []
+    },
+    {
+      "start": 3518.0,
+      "title": "締めの感想と他プロジェクトの告知",
+      "needs_review": []
+    }
+  ],
+  "stats": {
+    "calls": 13,
+    "input_tokens": 319822,
+    "output_tokens": 9035,
+    "cost_usd": 0.03719713,
+    "last_call_seconds": 6.561999999998079,
+    "titles": [
+      "Plan 9の概要とGoとの共通点",
+      "Plan 9で動くツールとGo移植の話",
+      "Google CloudでのPlan 9運用と3台構成",
+      "Plan 9を使い始めたきっかけ『UNIXという考え方』",
+      "パソコン工房で部品を揃えPlan 9機を自作",
+      "現在の普段使いPCとGoogleドキュメント",
+      "Plan 9はすべてファイル、9Pの仕組み",
+      "Plan 9の現状と財団・寄付による継続",
+      "Acmeエディタの特徴：すべてがテキスト",
+      "Acmeのエディター拡張の仕組み（Russ Cox氏）",
+      "締めの感想と他プロジェクトの告知"
+    ]
+  }
+}

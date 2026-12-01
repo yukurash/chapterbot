@@ -1,0 +1,49 @@
+{
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "AI時代のOSSメンテナンスを語る",
+      "needs_review": []
+    },
+    {
+      "start": 798.0,
+      "title": "ghqの派生ツールが生まれる理由",
+      "needs_review": []
+    },
+    {
+      "start": 1050.0,
+      "title": "ghqへのツリー表示PRをパイプで済ませる判断",
+      "needs_review": []
+    },
+    {
+      "start": 1280.0,
+      "title": "新作ツールをOSSで公開するか悩む",
+      "needs_review": []
+    },
+    {
+      "start": 2333.0,
+      "title": "OSSを公共財としてどう持続させるか",
+      "needs_review": []
+    },
+    {
+      "start": 3523.0,
+      "title": "Songmuさんのモチベーションの源",
+      "needs_review": []
+    }
+  ],
+  "stats": {
+    "calls": 13,
+    "input_tokens": 322671,
+    "output_tokens": 8203,
+    "cost_usd": 0.037276260000000006,
+    "last_call_seconds": 7.656999999999243,
+    "titles": [
+      "AI時代のOSSメンテナンスを語る",
+      "ghqの派生ツールが生まれる理由",
+      "ghqへのツリー表示PRをパイプで済ませる判断",
+      "新作ツールをOSSで公開するか悩む",
+      "OSSを公共財としてどう持続させるか",
+      "Songmuさんのモチベーションの源"
+    ]
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "amivoice-none-0s1800": {
+    "boundary": {
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5,
+      "median_offset": 5.0,
+      "matched": 2,
+      "predicted": 6,
+      "reference": 2
+    },
+    "nouns": {
+      "reference": [
+        "Even G2"
+      ],
+      "in_transcript": [],
+      "in_headings": [],
+      "transcript_rate": 0.0,
+      "heading_rate": 0.0,
+      "hand_checked": true,
+      "unchecked": []
+    },
+    "edit": {
+      "lines_added": 0,
+      "lines_deleted": 4,
+      "lines_modified": 3,
+      "char_edits": 59
+    },
+    "llm": {
+      "calls": 6,
+      "input_tokens": 149560,
+      "output_tokens": 5569,
+      "cost_usd": 0.01937782,
+      "last_call_seconds": 8.937000000001717,
+      "titles": [
+        "スマートグラス「Even Realities G1」の購入",
+        "G1の用途：翻訳・介護記録・予定表示",
+        "リング操作と録音・カメラへの周囲の目",
+        "買い切りと事業継続性、G2のAI機能",
+        "LLMのコンテキスト制御とDevin Fusion",
+        "大手各社の自社モデル開発とMicrosoft MAI",
+        "所属会社とデータエンジニアの業務"
+      ]
+    }
+  },
+  "amivoice-none-0s1800-hintl2": {
+    "boundary": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666,
+      "median_offset": 5.0,
+      "matched": 2,
+      "predicted": 4,
+      "reference": 2
+    },
+    "nouns": {
+      "reference": [
+        "Even G2"
+      ],
+      "in_transcript": [],
+      "in_headings": [],
+      "transcript_rate": 0.0,
+      "heading_rate": 0.0,
+      "hand_checked": true,
+      "unchecked": []
+    },
+    "edit": {
+      "lines_added": 0,
+      "lines_deleted": 2,
+      "lines_modified": 3,
+      "char_edits": 49
+    },
+    "llm": {
+      "calls": 6,
+      "input_tokens": 158084,
+      "output_tokens": 4369,
+      "cost_usd": 0.02048262,
+      "last_call_seconds": 7.313000000001921,
+      "titles": [
+        "前回の続き：音声入力とOSS雑談",
+        "LLMのコンテキスト制御とDevin Fusion",
+        "GitHub Copilotのモデル自動選択と複数モデルの組み合わせ",
+        "各社の自社モデル開発とコーディング特化の後段学習",
+        "会社紹介とデータエンジニアの活動"
+      ]
+    }
+  },
+  "amivoice-l1-0s1800": {
+    "boundary": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666,
+      "median_offset": 5.0,
+      "matched": 2,
+      "predicted": 4,
+      "reference": 2
+    },
+    "nouns": {
+      "reference": [
+        "Even G2"
+      ],
+      "in_transcript": [],
+      "in_headings": [],
+      "transcript_rate": 0.0,
+      "heading_rate": 0.0,
+      "hand_checked": true,
+      "unchecked": []
+    },
+    "edit": {
+      "lines_added": 0,
+      "lines_deleted": 2,
+      "lines_modified": 3,
+      "char_edits": 58
+    },
+    "llm": {
+      "calls": 6,
+      "input_tokens": 149471,
+      "output_tokens": 3926,
+      "cost_usd": 0.01603508,
+      "last_call_seconds": 8.343999999997322,
+      "titles": [
+        "スマートグラス「Even G1」の購入と比較検討",
+        "Even G1の用途：翻訳・介護記録・予定表示",
+        "Devin Fusion：高性能モデルと低コストモデルの使い分け",
+        "各社の自社コーディングモデル開発の動向",
+        "現在の会社でのデータエンジニアの活動"
+      ]
+    }
+  },
+  "amivoice-l2-0s1800": {
+    "boundary": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666,
+      "median_offset": 5.0,
+      "matched": 2,
+      "predicted": 4,
+      "reference": 2
+    },
+    "nouns": {
+      "reference": [
+        "Even G2"
+      ],
+      "in_transcript": [],
+      "in_headings": [],
+      "transcript_rate": 0.0,
+      "heading_rate": 0.0,
+      "hand_checked": true,
+      "unchecked": []
+    },
+    "edit": {
+      "lines_added": 0,
+      "lines_deleted": 2,
+      "lines_modified": 3,
+      "char_edits": 51
+    },
+    "llm": {
+      "calls": 6,
+      "input_tokens": 149407,
+      "output_tokens": 4196,
+      "cost_usd": 0.019141610000000003,
+      "last_call_seconds": 8.375,
+      "titles": [
+        "スマートグラス「Even」の購入と使い心地",
+        "LLMのコンテキスト制御とDevinフュージョン",
+        "GitHub Copilotのモデル自動選択と比較",
+        "各社の独自モデル開発とチューニングの潮流",
+        "10Xの会社紹介とデータエンジニアの仕事"
+      ]
+    }
+  },
+  "whisper-l2-0s1800": {
+    "boundary": {
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1": 0.5714285714285715,
+      "median_offset": 4.5,
+      "matched": 2,
+      "predicted": 5,
+      "reference": 2
+    },
+    "nouns": {
+      "reference": [
+        "Even G2"
+      ],
+      "in_transcript": [],
+      "in_headings": [],
+      "transcript_rate": 0.0,
+      "heading_rate": 0.0,
+      "hand_checked": true,
+      "unchecked": []
+    },
+    "edit": {
+      "lines_added": 0,
+      "lines_deleted": 3,
+      "lines_modified": 3,
+      "char_edits": 63
+    },
+    "llm": {
+      "calls": 6,
+      "input_tokens": 146939,
+      "output_tokens": 4023,
+      "cost_usd": 0.018080620000000002,
+      "last_call_seconds": 14.75,
+      "titles": [
+        "スマートグラス「Even Realities」の購入と使用感",
+        "LLMのコンテキスト管理とDevin Fusion",
+        "GitHub Copilotのオートモデル選択とHydra",
+        "DevinのSWE-1.7とパレート最適なモデル",
+        "MicrosoftのMAIなど自社モデル開発の動き",
+        "10Xの会社紹介とデータエンジニアの活動"
+      ]
+    }
+  }
+}

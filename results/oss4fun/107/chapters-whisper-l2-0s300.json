@@ -1,0 +1,21 @@
+{
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "Xフォロワー急増と近況",
+      "needs_review": [
+        "X"
+      ]
+    }
+  ],
+  "stats": {
+    "calls": 1,
+    "input_tokens": 24905,
+    "output_tokens": 613,
+    "cost_usd": 0.0030677200000000003,
+    "last_call_seconds": 8.390999999999622,
+    "titles": [
+      "Xフォロワー急増と近況"
+    ]
+  }
+}

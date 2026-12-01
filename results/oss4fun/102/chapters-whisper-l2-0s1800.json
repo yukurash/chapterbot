@@ -1,0 +1,49 @@
+{
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "スマートグラス「Even Realities」の購入と使用感",
+      "needs_review": []
+    },
+    {
+      "start": 721.0,
+      "title": "LLMのコンテキスト管理とDevin Fusion",
+      "needs_review": []
+    },
+    {
+      "start": 1081.0,
+      "title": "GitHub Copilotのオートモデル選択とHydra",
+      "needs_review": []
+    },
+    {
+      "start": 1200.0,
+      "title": "DevinのSWE-1.7とパレート最適なモデル",
+      "needs_review": []
+    },
+    {
+      "start": 1402.0,
+      "title": "MicrosoftのMAIなど自社モデル開発の動き",
+      "needs_review": []
+    },
+    {
+      "start": 1580.0,
+      "title": "10Xの会社紹介とデータエンジニアの活動",
+      "needs_review": []
+    }
+  ],
+  "stats": {
+    "calls": 6,
+    "input_tokens": 146939,
+    "output_tokens": 4023,
+    "cost_usd": 0.018080620000000002,
+    "last_call_seconds": 14.75,
+    "titles": [
+      "スマートグラス「Even Realities」の購入と使用感",
+      "LLMのコンテキスト管理とDevin Fusion",
+      "GitHub Copilotのオートモデル選択とHydra",
+      "DevinのSWE-1.7とパレート最適なモデル",
+      "MicrosoftのMAIなど自社モデル開発の動き",
+      "10Xの会社紹介とデータエンジニアの活動"
+    ]
+  }
+}

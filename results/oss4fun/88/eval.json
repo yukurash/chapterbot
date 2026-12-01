@@ -1,0 +1,43 @@
+{
+  "amivoice-l2": {
+    "boundary": {
+      "precision": 0.6,
+      "recall": 0.5,
+      "f1": 0.5454545454545454,
+      "median_offset": 3.0,
+      "matched": 3,
+      "predicted": 5,
+      "reference": 6
+    },
+    "nouns": {
+      "reference": [],
+      "in_transcript": [],
+      "in_headings": [],
+      "transcript_rate": null,
+      "heading_rate": null,
+      "hand_checked": true,
+      "unchecked": []
+    },
+    "edit": {
+      "lines_added": 3,
+      "lines_deleted": 2,
+      "lines_modified": 4,
+      "char_edits": 104
+    },
+    "llm": {
+      "calls": 13,
+      "input_tokens": 322671,
+      "output_tokens": 8203,
+      "cost_usd": 0.037276260000000006,
+      "last_call_seconds": 7.656999999999243,
+      "titles": [
+        "AI時代のOSSメンテナンスを語る",
+        "ghqの派生ツールが生まれる理由",
+        "ghqへのツリー表示PRをパイプで済ませる判断",
+        "新作ツールをOSSで公開するか悩む",
+        "OSSを公共財としてどう持続させるか",
+        "Songmuさんのモチベーションの源"
+      ]
+    }
+  }
+}

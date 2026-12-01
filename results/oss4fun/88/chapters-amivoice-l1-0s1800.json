@@ -1,0 +1,31 @@
+{
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "AI生成PRとOSSメンテナーの負担",
+      "needs_review": []
+    },
+    {
+      "start": 798.0,
+      "title": "ghqのオルタナティブが作られる理由",
+      "needs_review": []
+    },
+    {
+      "start": 1678.0,
+      "title": "AIスロップと、OSS貢献のステータス化",
+      "needs_review": []
+    }
+  ],
+  "stats": {
+    "calls": 6,
+    "input_tokens": 149000,
+    "output_tokens": 3251,
+    "cost_usd": 0.018106820000000003,
+    "last_call_seconds": 7.75,
+    "titles": [
+      "AI生成PRとOSSメンテナーの負担",
+      "ghqのオルタナティブが作られる理由",
+      "AIスロップと、OSS貢献のステータス化"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "AI生成のPRとOSSメンテナーの負荷",
+      "needs_review": [
+        "OSS"
+      ]
+    },
+    {
+      "start": 802.0,
+      "title": "ghqの代替実装と継続的なメンテナンス",
+      "needs_review": []
+    },
+    {
+      "start": 1281.0,
+      "title": "新作ツールをOSSとして公開するか",
+      "needs_review": [
+        "OSS"
+      ]
+    }
+  ],
+  "stats": {
+    "calls": 6,
+    "input_tokens": 148832,
+    "output_tokens": 3083,
+    "cost_usd": 0.017989220000000004,
+    "last_call_seconds": 6.014999999999418,
+    "titles": [
+      "AI生成のPRとOSSメンテナーの負荷",
+      "ghqの代替実装と継続的なメンテナンス",
+      "新作ツールをOSSとして公開するか"
+    ]
+  }
+}
