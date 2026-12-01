@@ -1,0 +1,7 @@
+0:00 Plan 9とは：UNIXの次を目指したOS
+8:43 Plan 9で動くGo製ツールの現状（要確認: 9）
+12:21 Plan 9の運用：Google Cloud上の3台構成
+16:00 Plan 9のフォーク：Nine LegacyとNine Front
+18:22 Plan 9を使い始めたきっかけ：UNIXという考え方
+24:24 Windowsを捨ててPlan 9専用環境に（要確認: 9）
+29:25 普段使いのPCはArch Linux

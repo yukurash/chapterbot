@@ -1,0 +1,5 @@
+0:00 Plan 9とは：UNIXの次を目指したOS
+8:31 Plan 9で動くツールと移植の状況
+12:38 Plan 9の現在の運用：Google Cloud上の3台構成
+15:58 Plan 9は実機で動くか（9legacyと9front）
+18:23 Plan 9を使い始めたきっかけ

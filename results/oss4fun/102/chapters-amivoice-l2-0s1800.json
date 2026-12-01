@@ -1,0 +1,43 @@
+{
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "スマートグラス「Even」の購入と使い心地",
+      "needs_review": []
+    },
+    {
+      "start": 718.0,
+      "title": "LLMのコンテキスト制御とDevinフュージョン",
+      "needs_review": []
+    },
+    {
+      "start": 1088.0,
+      "title": "GitHub Copilotのモデル自動選択と比較",
+      "needs_review": []
+    },
+    {
+      "start": 1365.0,
+      "title": "各社の独自モデル開発とチューニングの潮流",
+      "needs_review": []
+    },
+    {
+      "start": 1578.0,
+      "title": "10Xの会社紹介とデータエンジニアの仕事",
+      "needs_review": []
+    }
+  ],
+  "stats": {
+    "calls": 6,
+    "input_tokens": 149407,
+    "output_tokens": 4196,
+    "cost_usd": 0.019141610000000003,
+    "last_call_seconds": 8.375,
+    "titles": [
+      "スマートグラス「Even」の購入と使い心地",
+      "LLMのコンテキスト制御とDevinフュージョン",
+      "GitHub Copilotのモデル自動選択と比較",
+      "各社の独自モデル開発とチューニングの潮流",
+      "10Xの会社紹介とデータエンジニアの仕事"
+    ]
+  }
+}

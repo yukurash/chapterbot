@@ -1,0 +1,248 @@
+{
+  "amivoice-none-0s1800": {
+    "boundary": {
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1": 0.75,
+      "median_offset": 1.0,
+      "matched": 3,
+      "predicted": 4,
+      "reference": 4
+    },
+    "nouns": {
+      "reference": [
+        "Go",
+        "Plan 9"
+      ],
+      "in_transcript": [
+        "Go"
+      ],
+      "in_headings": [
+        "Go",
+        "Plan 9"
+      ],
+      "transcript_rate": 0.5,
+      "heading_rate": 1.0,
+      "hand_checked": true,
+      "unchecked": []
+    },
+    "edit": {
+      "lines_added": 1,
+      "lines_deleted": 1,
+      "lines_modified": 4,
+      "char_edits": 75
+    },
+    "llm": {
+      "calls": 6,
+      "input_tokens": 147583,
+      "output_tokens": 4606,
+      "cost_usd": 0.01850092,
+      "last_call_seconds": 7.514999999999418,
+      "titles": [
+        "Plan 9とは：UNIXの次を目指したOS",
+        "Plan 9で動くツールと移植の状況",
+        "Plan 9の現在の運用：Google Cloud上の3台構成",
+        "Plan 9は実機で動くか（9legacyと9front）",
+        "Plan 9を使い始めたきっかけ"
+      ]
+    }
+  },
+  "amivoice-none-0s1800-hintl2": {
+    "boundary": {
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1": 0.75,
+      "median_offset": 1.0,
+      "matched": 3,
+      "predicted": 4,
+      "reference": 4
+    },
+    "nouns": {
+      "reference": [
+        "Go",
+        "Plan 9"
+      ],
+      "in_transcript": [
+        "Go"
+      ],
+      "in_headings": [
+        "Go",
+        "Plan 9"
+      ],
+      "transcript_rate": 0.5,
+      "heading_rate": 1.0,
+      "hand_checked": true,
+      "unchecked": []
+    },
+    "edit": {
+      "lines_added": 1,
+      "lines_deleted": 1,
+      "lines_modified": 4,
+      "char_edits": 72
+    },
+    "llm": {
+      "calls": 6,
+      "input_tokens": 156373,
+      "output_tokens": 4566,
+      "cost_usd": 0.02023892,
+      "last_call_seconds": 6.5939999999973224,
+      "titles": [
+        "Plan9の成り立ちとUNIXとの関係",
+        "Plan9で動くツールと移植状況",
+        "Google CloudでのPlan9運用と3台構成",
+        "Plan9の2系統と実機対応",
+        "Plan9を使い始めたきっかけ"
+      ]
+    }
+  },
+  "amivoice-l1-0s1800": {
+    "boundary": {
+      "precision": 0.5,
+      "recall": 0.75,
+      "f1": 0.6,
+      "median_offset": 1.0,
+      "matched": 3,
+      "predicted": 6,
+      "reference": 4
+    },
+    "nouns": {
+      "reference": [
+        "Go",
+        "Plan 9"
+      ],
+      "in_transcript": [
+        "Go",
+        "Plan 9"
+      ],
+      "in_headings": [
+        "Go",
+        "Plan 9"
+      ],
+      "transcript_rate": 1.0,
+      "heading_rate": 1.0,
+      "hand_checked": true,
+      "unchecked": []
+    },
+    "edit": {
+      "lines_added": 1,
+      "lines_deleted": 3,
+      "lines_modified": 4,
+      "char_edits": 74
+    },
+    "llm": {
+      "calls": 6,
+      "input_tokens": 147589,
+      "output_tokens": 5053,
+      "cost_usd": 0.018725620000000002,
+      "last_call_seconds": 11.656999999999243,
+      "titles": [
+        "Plan 9とは何か：UNIXの次の system",
+        "Plan 9由来のCSPと並行処理",
+        "Plan 9で動くツールと移植状況",
+        "Google CloudでのPlan 9運用と3台構成",
+        "Plan 9を使い始めたきっかけ",
+        "パソコン工房で部品を揃え自作機で起動",
+        "大学時代のノートPCでUNIXに挑戦"
+      ]
+    }
+  },
+  "amivoice-l2-0s1800": {
+    "boundary": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5,
+      "median_offset": 2.5,
+      "matched": 2,
+      "predicted": 4,
+      "reference": 4
+    },
+    "nouns": {
+      "reference": [
+        "Go",
+        "Plan 9"
+      ],
+      "in_transcript": [
+        "Go",
+        "Plan 9"
+      ],
+      "in_headings": [
+        "Go",
+        "Plan 9"
+      ],
+      "transcript_rate": 1.0,
+      "heading_rate": 1.0,
+      "hand_checked": true,
+      "unchecked": []
+    },
+    "edit": {
+      "lines_added": 2,
+      "lines_deleted": 2,
+      "lines_modified": 3,
+      "char_edits": 99
+    },
+    "llm": {
+      "calls": 6,
+      "input_tokens": 147510,
+      "output_tokens": 4365,
+      "cost_usd": 0.01836582,
+      "last_call_seconds": 9.531999999999243,
+      "titles": [
+        "Plan9とは：UNIXの次を目指したOS",
+        "Google CloudでのPlan9運用と3台構成",
+        "Plan9を使い始めたきっかけ（『UNIXという考え方』）",
+        "パソコン工房で自作機を組みPlan9を起動",
+        "大学時代のデュアルブートとUNIXへの苦戦"
+      ]
+    }
+  },
+  "whisper-l2-0s1800": {
+    "boundary": {
+      "precision": 0.5,
+      "recall": 0.75,
+      "f1": 0.6,
+      "median_offset": 12.0,
+      "matched": 3,
+      "predicted": 6,
+      "reference": 4
+    },
+    "nouns": {
+      "reference": [
+        "Go",
+        "Plan 9"
+      ],
+      "in_transcript": [
+        "Go"
+      ],
+      "in_headings": [
+        "Go",
+        "Plan 9"
+      ],
+      "transcript_rate": 0.5,
+      "heading_rate": 1.0,
+      "hand_checked": true,
+      "unchecked": []
+    },
+    "edit": {
+      "lines_added": 1,
+      "lines_deleted": 3,
+      "lines_modified": 4,
+      "char_edits": 82
+    },
+    "llm": {
+      "calls": 6,
+      "input_tokens": 147338,
+      "output_tokens": 5634,
+      "cost_usd": 0.01896592,
+      "last_call_seconds": 8.186999999999898,
+      "titles": [
+        "Plan 9とは：UNIXの次を目指したOS",
+        "Plan 9で動くGo製ツールの現状",
+        "Plan 9の運用：Google Cloud上の3台構成",
+        "Plan 9のフォーク：Nine LegacyとNine Front",
+        "Plan 9を使い始めたきっかけ：UNIXという考え方",
+        "Windowsを捨ててPlan 9専用環境に",
+        "普段使いのPCはArch Linux"
+      ]
+    }
+  }
+}

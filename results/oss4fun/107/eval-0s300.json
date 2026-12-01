@@ -1,0 +1,40 @@
+{
+  "whisper-l2-0s300": {
+    "boundary": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "median_offset": null,
+      "matched": 0,
+      "predicted": 0,
+      "reference": 2
+    },
+    "nouns": {
+      "reference": [
+        "ISUCON",
+        "kawasy",
+        "タイトルコール"
+      ],
+      "in_transcript": [],
+      "in_headings": [],
+      "transcript_rate": 0.0,
+      "heading_rate": 0.0
+    },
+    "edit": {
+      "lines_added": 2,
+      "lines_deleted": 0,
+      "lines_modified": 1,
+      "char_edits": 60
+    },
+    "llm": {
+      "calls": 1,
+      "input_tokens": 24905,
+      "output_tokens": 613,
+      "cost_usd": 0.0030677200000000003,
+      "last_call_seconds": 8.390999999999622,
+      "titles": [
+        "Xフォロワー急増と近況"
+      ]
+    }
+  }
+}

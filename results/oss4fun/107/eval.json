@@ -1,0 +1,58 @@
+{
+  "live-l2-x4": {
+    "boundary": {
+      "precision": 0.36363636363636365,
+      "recall": 0.5,
+      "f1": 0.4210526315789474,
+      "median_offset": 4.5,
+      "matched": 4,
+      "predicted": 11,
+      "reference": 8
+    },
+    "nouns": {
+      "reference": [
+        "ISUCON",
+        "kawasy"
+      ],
+      "in_transcript": [
+        "ISUCON",
+        "kawasy"
+      ],
+      "in_headings": [
+        "ISUCON",
+        "kawasy"
+      ],
+      "transcript_rate": 1.0,
+      "heading_rate": 1.0,
+      "hand_checked": true,
+      "unchecked": []
+    },
+    "edit": {
+      "lines_added": 4,
+      "lines_deleted": 7,
+      "lines_modified": 5,
+      "char_edits": 158
+    },
+    "llm": {
+      "calls": 11,
+      "input_tokens": 270722,
+      "output_tokens": 7531,
+      "cost_usd": 0.033492320000000006,
+      "last_call_seconds": 6.797000000002299,
+      "titles": [
+        "オープニングとゲストのkawasyさん紹介",
+        "タイピングベアーズとAI参戦の振り返り",
+        "無人ハーネス系チームの傾向",
+        "品質チェック・評価を重視した取り組み",
+        "自然言語ルールの肥大化と自由度のバランス",
+        "運営トラブルへの備えと運営側の進化",
+        "薄いハーネスの危険性と不正・妨害への対策",
+        "再起動試験の追試で落ちるケースと自動化",
+        "ISUCON本番のインスタンス構成を事前検証",
+        "評価セットの問題選びと作問",
+        "エージェントハーネスを公開するか迷う",
+        "kawasyさんとISUCONの近況を雑談"
+      ]
+    }
+  }
+}

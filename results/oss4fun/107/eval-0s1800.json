@@ -1,0 +1,235 @@
+{
+  "amivoice-none-0s1800": {
+    "boundary": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1": 0.4,
+      "median_offset": 2.0,
+      "matched": 2,
+      "predicted": 6,
+      "reference": 4
+    },
+    "nouns": {
+      "reference": [
+        "ISUCON",
+        "kawasy"
+      ],
+      "in_transcript": [],
+      "in_headings": [],
+      "transcript_rate": 0.0,
+      "heading_rate": 0.0,
+      "hand_checked": true,
+      "unchecked": []
+    },
+    "edit": {
+      "lines_added": 2,
+      "lines_deleted": 4,
+      "lines_modified": 3,
+      "char_edits": 102
+    },
+    "llm": {
+      "calls": 6,
+      "input_tokens": 149182,
+      "output_tokens": 4690,
+      "cost_usd": 0.01886272,
+      "last_call_seconds": 10.764999999999418,
+      "titles": [
+        "番組導入とゲストkawasyさんの近況",
+        "大会で無人ハーネスを組んだ振り返り",
+        "AI利用レギュレーションへの考え方",
+        "他チームの無人ハーネス・自動化アプローチ",
+        "品質チェック重視と評価の回し方",
+        "大会のベンチ実行の不安定さ",
+        "エージェントの情報参照とブラウザ権限"
+      ]
+    }
+  },
+  "amivoice-none-0s1800-hintl2": {
+    "boundary": {
+      "precision": 0.6666666666666666,
+      "recall": 0.5,
+      "f1": 0.5714285714285715,
+      "median_offset": 6.0,
+      "matched": 2,
+      "predicted": 3,
+      "reference": 4
+    },
+    "nouns": {
+      "reference": [
+        "ISUCON",
+        "kawasy"
+      ],
+      "in_transcript": [],
+      "in_headings": [
+        "ISUCON"
+      ],
+      "transcript_rate": 0.0,
+      "heading_rate": 0.5,
+      "hand_checked": true,
+      "unchecked": []
+    },
+    "edit": {
+      "lines_added": 2,
+      "lines_deleted": 1,
+      "lines_modified": 3,
+      "char_edits": 105
+    },
+    "llm": {
+      "calls": 6,
+      "input_tokens": 157905,
+      "output_tokens": 4196,
+      "cost_usd": 0.02036032,
+      "last_call_seconds": 8.359000000000378,
+      "titles": [
+        "オープニング：Xフォロワー急増とゲスト紹介",
+        "ISUCON優勝と無人ハーネスの話題",
+        "ISUCON本番のベンチマーク負荷とトラブル",
+        "エージェントのリーダーボードとブラウザ操作"
+      ]
+    }
+  },
+  "amivoice-l1-0s1800": {
+    "boundary": {
+      "precision": 0.25,
+      "recall": 0.25,
+      "f1": 0.25,
+      "median_offset": 11.0,
+      "matched": 1,
+      "predicted": 4,
+      "reference": 4
+    },
+    "nouns": {
+      "reference": [
+        "ISUCON",
+        "kawasy"
+      ],
+      "in_transcript": [
+        "ISUCON",
+        "kawasy"
+      ],
+      "in_headings": [
+        "ISUCON"
+      ],
+      "transcript_rate": 1.0,
+      "heading_rate": 0.5,
+      "hand_checked": true,
+      "unchecked": []
+    },
+    "edit": {
+      "lines_added": 3,
+      "lines_deleted": 3,
+      "lines_modified": 2,
+      "char_edits": 105
+    },
+    "llm": {
+      "calls": 6,
+      "input_tokens": 149117,
+      "output_tokens": 4143,
+      "cost_usd": 0.01857622,
+      "last_call_seconds": 9.156999999999243,
+      "titles": [
+        "オープニング・ゲスト紹介とXの近況",
+        "ISUCON優勝と無人ハーネスの話題",
+        "準備編ブログとPR時系列の公開準備",
+        "評価レポートのHTMLと実行ログの確認",
+        "自然言語ルールの追加と自由度のバランス"
+      ]
+    }
+  },
+  "amivoice-l2-0s1800": {
+    "boundary": {
+      "precision": 0.42857142857142855,
+      "recall": 0.75,
+      "f1": 0.5454545454545454,
+      "median_offset": 2.0,
+      "matched": 3,
+      "predicted": 7,
+      "reference": 4
+    },
+    "nouns": {
+      "reference": [
+        "ISUCON",
+        "kawasy"
+      ],
+      "in_transcript": [
+        "ISUCON",
+        "kawasy"
+      ],
+      "in_headings": [
+        "ISUCON",
+        "kawasy"
+      ],
+      "transcript_rate": 1.0,
+      "heading_rate": 1.0,
+      "hand_checked": true,
+      "unchecked": []
+    },
+    "edit": {
+      "lines_added": 1,
+      "lines_deleted": 4,
+      "lines_modified": 4,
+      "char_edits": 96
+    },
+    "llm": {
+      "calls": 6,
+      "input_tokens": 149310,
+      "output_tokens": 5781,
+      "cost_usd": 0.019433820000000004,
+      "last_call_seconds": 10.40599999999904,
+      "titles": [
+        "Xフォロワー急増と近況トーク",
+        "番組紹介とゲストのkawasyさん（kawasy）",
+        "AI利用レギュレーションとハーネス開発の経緯",
+        "他チームの無人ハーネスとアプローチ",
+        "kawasyさんの準備編ブログとPR公開準備",
+        "品質チェックと評価・実験管理の重要性",
+        "自然言語ルールの肥大化と矛盾の問題",
+        "ISUCON本選のベンチ負荷とトラブル"
+      ]
+    }
+  },
+  "whisper-l2-0s1800": {
+    "boundary": {
+      "precision": 0.2,
+      "recall": 0.25,
+      "f1": 0.22222222222222224,
+      "median_offset": 1.0,
+      "matched": 1,
+      "predicted": 5,
+      "reference": 4
+    },
+    "nouns": {
+      "reference": [
+        "ISUCON",
+        "kawasy"
+      ],
+      "in_transcript": [],
+      "in_headings": [],
+      "transcript_rate": 0.0,
+      "heading_rate": 0.0,
+      "hand_checked": true,
+      "unchecked": []
+    },
+    "edit": {
+      "lines_added": 3,
+      "lines_deleted": 4,
+      "lines_modified": 2,
+      "char_edits": 98
+    },
+    "llm": {
+      "calls": 6,
+      "input_tokens": 149550,
+      "output_tokens": 4514,
+      "cost_usd": 0.01932921,
+      "last_call_seconds": 13.328000000001339,
+      "titles": [
+        "Xの反響とkawasyさんの自己紹介",
+        "AI利用レギュレーションへの考えと参加の経緯",
+        "無人ハーネスで挑むチームの傾向",
+        "品質チェック重視と評価の回し方",
+        "自然言語ルールの肥大化と挙動による制御",
+        "運営側の整備が自動化エージェントに有利"
+      ]
+    }
+  }
+}

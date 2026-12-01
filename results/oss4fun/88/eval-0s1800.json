@@ -1,0 +1,195 @@
+{
+  "amivoice-none-0s1800": {
+    "boundary": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1": 0.4,
+      "median_offset": 1.0,
+      "matched": 1,
+      "predicted": 3,
+      "reference": 2
+    },
+    "nouns": {
+      "reference": [],
+      "in_transcript": [],
+      "in_headings": [],
+      "transcript_rate": null,
+      "heading_rate": null,
+      "hand_checked": true,
+      "unchecked": []
+    },
+    "edit": {
+      "lines_added": 1,
+      "lines_deleted": 2,
+      "lines_modified": 2,
+      "char_edits": 45
+    },
+    "llm": {
+      "calls": 6,
+      "input_tokens": 149060,
+      "output_tokens": 3146,
+      "cost_usd": 0.018066320000000004,
+      "last_call_seconds": 9.514999999999418,
+      "titles": [
+        "AI時代のOSSメンテナンスをめぐる対談",
+        "ghqのオルタナティブと継続メンテナンス",
+        "新ツールをOSSとして公開するかの選択肢",
+        "最近のメンテナー間の揉め事と信頼性の難しさ"
+      ]
+    }
+  },
+  "amivoice-none-0s1800-hintl2": {
+    "boundary": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "median_offset": 1.5,
+      "matched": 2,
+      "predicted": 2,
+      "reference": 2
+    },
+    "nouns": {
+      "reference": [],
+      "in_transcript": [],
+      "in_headings": [],
+      "transcript_rate": null,
+      "heading_rate": null,
+      "hand_checked": true,
+      "unchecked": []
+    },
+    "edit": {
+      "lines_added": 0,
+      "lines_deleted": 0,
+      "lines_modified": 3,
+      "char_edits": 38
+    },
+    "llm": {
+      "calls": 6,
+      "input_tokens": 156090,
+      "output_tokens": 4181,
+      "cost_usd": 0.01998982,
+      "last_call_seconds": 7.01600000000326,
+      "titles": [
+        "AI時代のOSS開発とメンテナンス",
+        "ghqのオルタナティブと用途に合わせたフォーク",
+        "OSSのメンテナンス疲れとアーカイブ問題"
+      ]
+    }
+  },
+  "amivoice-l1-0s1800": {
+    "boundary": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5,
+      "median_offset": 1.0,
+      "matched": 1,
+      "predicted": 2,
+      "reference": 2
+    },
+    "nouns": {
+      "reference": [],
+      "in_transcript": [],
+      "in_headings": [],
+      "transcript_rate": null,
+      "heading_rate": null,
+      "hand_checked": true,
+      "unchecked": []
+    },
+    "edit": {
+      "lines_added": 1,
+      "lines_deleted": 1,
+      "lines_modified": 2,
+      "char_edits": 46
+    },
+    "llm": {
+      "calls": 6,
+      "input_tokens": 149000,
+      "output_tokens": 3251,
+      "cost_usd": 0.018106820000000003,
+      "last_call_seconds": 7.75,
+      "titles": [
+        "AI生成PRとOSSメンテナーの負担",
+        "ghqのオルタナティブが作られる理由",
+        "AIスロップと、OSS貢献のステータス化"
+      ]
+    }
+  },
+  "amivoice-l2-0s1800": {
+    "boundary": {
+      "precision": 0.25,
+      "recall": 0.5,
+      "f1": 0.3333333333333333,
+      "median_offset": 1.0,
+      "matched": 1,
+      "predicted": 4,
+      "reference": 2
+    },
+    "nouns": {
+      "reference": [],
+      "in_transcript": [],
+      "in_headings": [],
+      "transcript_rate": null,
+      "heading_rate": null,
+      "hand_checked": true,
+      "unchecked": []
+    },
+    "edit": {
+      "lines_added": 1,
+      "lines_deleted": 3,
+      "lines_modified": 2,
+      "char_edits": 47
+    },
+    "llm": {
+      "calls": 6,
+      "input_tokens": 149078,
+      "output_tokens": 3561,
+      "cost_usd": 0.01827742,
+      "last_call_seconds": 8.28099999999904,
+      "titles": [
+        "AI生成PRとOSSメンテナンスの負担",
+        "ghqのオルタナティブが生まれる理由",
+        "機能を増やさない方針と、ghqへの機能追加PR",
+        "新規ツールをOSSにするかと注目への不安",
+        "AIスロップと貢献の承認欲求"
+      ]
+    }
+  },
+  "whisper-l2-0s1800": {
+    "boundary": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5,
+      "median_offset": 3.0,
+      "matched": 1,
+      "predicted": 2,
+      "reference": 2
+    },
+    "nouns": {
+      "reference": [],
+      "in_transcript": [],
+      "in_headings": [],
+      "transcript_rate": null,
+      "heading_rate": null,
+      "hand_checked": true,
+      "unchecked": []
+    },
+    "edit": {
+      "lines_added": 1,
+      "lines_deleted": 1,
+      "lines_modified": 2,
+      "char_edits": 47
+    },
+    "llm": {
+      "calls": 6,
+      "input_tokens": 148832,
+      "output_tokens": 3083,
+      "cost_usd": 0.017989220000000004,
+      "last_call_seconds": 6.014999999999418,
+      "titles": [
+        "AI生成のPRとOSSメンテナーの負荷",
+        "ghqの代替実装と継続的なメンテナンス",
+        "新作ツールをOSSとして公開するか"
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "前回の続き：音声入力とOSS雑談",
+      "needs_review": []
+    },
+    {
+      "start": 718.0,
+      "title": "LLMのコンテキスト制御とDevin Fusion",
+      "needs_review": [
+        "Fusion"
+      ]
+    },
+    {
+      "start": 1088.0,
+      "title": "GitHub Copilotのモデル自動選択と複数モデルの組み合わせ",
+      "needs_review": []
+    },
+    {
+      "start": 1365.0,
+      "title": "各社の自社モデル開発とコーディング特化の後段学習",
+      "needs_review": []
+    },
+    {
+      "start": 1578.0,
+      "title": "会社紹介とデータエンジニアの活動",
+      "needs_review": []
+    }
+  ],
+  "stats": {
+    "calls": 6,
+    "input_tokens": 158084,
+    "output_tokens": 4369,
+    "cost_usd": 0.02048262,
+    "last_call_seconds": 7.313000000001921,
+    "titles": [
+      "前回の続き：音声入力とOSS雑談",
+      "LLMのコンテキスト制御とDevin Fusion",
+      "GitHub Copilotのモデル自動選択と複数モデルの組み合わせ",
+      "各社の自社モデル開発とコーディング特化の後段学習",
+      "会社紹介とデータエンジニアの活動"
+    ]
+  }
+}

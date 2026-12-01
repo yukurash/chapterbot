@@ -1,0 +1,43 @@
+{
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "Plan 9とは：UNIXの次を目指したOS",
+      "needs_review": []
+    },
+    {
+      "start": 511.0,
+      "title": "Plan 9で動くツールと移植の状況",
+      "needs_review": []
+    },
+    {
+      "start": 758.0,
+      "title": "Plan 9の現在の運用：Google Cloud上の3台構成",
+      "needs_review": []
+    },
+    {
+      "start": 958.0,
+      "title": "Plan 9は実機で動くか（9legacyと9front）",
+      "needs_review": []
+    },
+    {
+      "start": 1103.0,
+      "title": "Plan 9を使い始めたきっかけ",
+      "needs_review": []
+    }
+  ],
+  "stats": {
+    "calls": 6,
+    "input_tokens": 147583,
+    "output_tokens": 4606,
+    "cost_usd": 0.01850092,
+    "last_call_seconds": 7.514999999999418,
+    "titles": [
+      "Plan 9とは：UNIXの次を目指したOS",
+      "Plan 9で動くツールと移植の状況",
+      "Plan 9の現在の運用：Google Cloud上の3台構成",
+      "Plan 9は実機で動くか（9legacyと9front）",
+      "Plan 9を使い始めたきっかけ"
+    ]
+  }
+}

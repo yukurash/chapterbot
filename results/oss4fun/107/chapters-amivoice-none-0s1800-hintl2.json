@@ -1,0 +1,37 @@
+{
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "オープニング：Xフォロワー急増とゲスト紹介",
+      "needs_review": []
+    },
+    {
+      "start": 201.0,
+      "title": "ISUCON優勝と無人ハーネスの話題",
+      "needs_review": []
+    },
+    {
+      "start": 1467.0,
+      "title": "ISUCON本番のベンチマーク負荷とトラブル",
+      "needs_review": []
+    },
+    {
+      "start": 1716.0,
+      "title": "エージェントのリーダーボードとブラウザ操作",
+      "needs_review": []
+    }
+  ],
+  "stats": {
+    "calls": 6,
+    "input_tokens": 157905,
+    "output_tokens": 4196,
+    "cost_usd": 0.02036032,
+    "last_call_seconds": 8.359000000000378,
+    "titles": [
+      "オープニング：Xフォロワー急増とゲスト紹介",
+      "ISUCON優勝と無人ハーネスの話題",
+      "ISUCON本番のベンチマーク負荷とトラブル",
+      "エージェントのリーダーボードとブラウザ操作"
+    ]
+  }
+}

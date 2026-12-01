@@ -1,0 +1,43 @@
+{
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "Plan9の成り立ちとUNIXとの関係",
+      "needs_review": []
+    },
+    {
+      "start": 511.0,
+      "title": "Plan9で動くツールと移植状況",
+      "needs_review": []
+    },
+    {
+      "start": 758.0,
+      "title": "Google CloudでのPlan9運用と3台構成",
+      "needs_review": []
+    },
+    {
+      "start": 958.0,
+      "title": "Plan9の2系統と実機対応",
+      "needs_review": []
+    },
+    {
+      "start": 1103.0,
+      "title": "Plan9を使い始めたきっかけ",
+      "needs_review": []
+    }
+  ],
+  "stats": {
+    "calls": 6,
+    "input_tokens": 156373,
+    "output_tokens": 4566,
+    "cost_usd": 0.02023892,
+    "last_call_seconds": 6.5939999999973224,
+    "titles": [
+      "Plan9の成り立ちとUNIXとの関係",
+      "Plan9で動くツールと移植状況",
+      "Google CloudでのPlan9運用と3台構成",
+      "Plan9の2系統と実機対応",
+      "Plan9を使い始めたきっかけ"
+    ]
+  }
+}

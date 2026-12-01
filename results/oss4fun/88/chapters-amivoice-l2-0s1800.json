@@ -1,0 +1,43 @@
+{
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "AI生成PRとOSSメンテナンスの負担",
+      "needs_review": []
+    },
+    {
+      "start": 798.0,
+      "title": "ghqのオルタナティブが生まれる理由",
+      "needs_review": []
+    },
+    {
+      "start": 1010.0,
+      "title": "機能を増やさない方針と、ghqへの機能追加PR",
+      "needs_review": []
+    },
+    {
+      "start": 1280.0,
+      "title": "新規ツールをOSSにするかと注目への不安",
+      "needs_review": []
+    },
+    {
+      "start": 1678.0,
+      "title": "AIスロップと貢献の承認欲求",
+      "needs_review": []
+    }
+  ],
+  "stats": {
+    "calls": 6,
+    "input_tokens": 149078,
+    "output_tokens": 3561,
+    "cost_usd": 0.01827742,
+    "last_call_seconds": 8.28099999999904,
+    "titles": [
+      "AI生成PRとOSSメンテナンスの負担",
+      "ghqのオルタナティブが生まれる理由",
+      "機能を増やさない方針と、ghqへの機能追加PR",
+      "新規ツールをOSSにするかと注目への不安",
+      "AIスロップと貢献の承認欲求"
+    ]
+  }
+}

@@ -1,0 +1,1132 @@
+[
+  {
+    "written": "ISUCON",
+    "reading": "アイスーコン",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "ISUCON",
+    "reading": "イスコン",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "kawasy",
+    "reading": "カワシー",
+    "cls": "名前"
+  },
+  {
+    "written": "takesako",
+    "reading": "タケサコ",
+    "cls": "名前"
+  },
+  {
+    "written": "神山まるごと高専",
+    "reading": "かみやままるごとこうせん",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "kamiyama_kosen",
+    "reading": "カミヤマコウセン",
+    "cls": "名前"
+  },
+  {
+    "written": "C言語",
+    "reading": "シーげんご",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "YAPCTokyo",
+    "reading": "ヤプシートウキョウ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "YAPC",
+    "reading": "ヤプシー",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "YAPCAsiaTokyo",
+    "reading": "ヤプシーエイシアトウキョウ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "YAPCHakodate",
+    "reading": "ヤプシーハコダテ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "YAPCFukuoka",
+    "reading": "ヤプシーフクオカ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "Perl",
+    "reading": "パール",
+    "cls": "製品名"
+  },
+  {
+    "written": "Perl",
+    "reading": "ペール",
+    "cls": "製品名"
+  },
+  {
+    "written": "Namazu",
+    "reading": "ナマズ",
+    "cls": "製品名"
+  },
+  {
+    "written": "uuencode",
+    "reading": "ユーユーエンコード",
+    "cls": "製品名"
+  },
+  {
+    "written": "karupanerura",
+    "reading": "カルパネルラ",
+    "cls": "名前"
+  },
+  {
+    "written": "PiO",
+    "reading": "ピオ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "大田区産業プラザPiO",
+    "reading": "おおたくさんぎょうプラザピオ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "リクルート",
+    "reading": "リクルート",
+    "cls": "会社名"
+  },
+  {
+    "written": "バーチャファイター",
+    "reading": "バーチャファイター",
+    "cls": "製品名"
+  },
+  {
+    "written": "SEGA",
+    "reading": "セガ",
+    "cls": "会社名"
+  },
+  {
+    "written": "ぷよぷよ",
+    "reading": "ぷよぷよ",
+    "cls": "製品名"
+  },
+  {
+    "written": "Wikipedia",
+    "reading": "ウィキペディア",
+    "cls": "製品名"
+  },
+  {
+    "written": "IPA",
+    "reading": "アイピーエー",
+    "cls": "会社名"
+  },
+  {
+    "written": "セキュリティキャンプ",
+    "reading": "セキュリティキャンプ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "CTF",
+    "reading": "シーティーエフ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "キャプチャーザフラッグ",
+    "reading": "キャプチャーザフラッグ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "田中邦裕",
+    "reading": "たなかくにひろ",
+    "cls": "名前"
+  },
+  {
+    "written": "寺田親弘",
+    "reading": "てらだちかひろ",
+    "cls": "名前"
+  },
+  {
+    "written": "茅乃舎",
+    "reading": "かやのや",
+    "cls": "製品名"
+  },
+  {
+    "written": "茅乃舎だし",
+    "reading": "かやのやだし",
+    "cls": "製品名"
+  },
+  {
+    "written": "久原本家",
+    "reading": "くはらほんけ",
+    "cls": "会社名"
+  },
+  {
+    "written": "ヴァル研究所",
+    "reading": "ヴァルけんきゅうじょ",
+    "cls": "会社名"
+  },
+  {
+    "written": "えきすぱあと",
+    "reading": "えきすぱあと",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "デンソーウェーブ",
+    "reading": "デンソーウェーブ",
+    "cls": "会社名"
+  },
+  {
+    "written": "QRコードドットコム",
+    "reading": "キューアールコードドットコム",
+    "cls": "製品名"
+  },
+  {
+    "written": "メモリースティック",
+    "reading": "メモリースティック",
+    "cls": "製品名"
+  },
+  {
+    "written": "SDメモリーカード",
+    "reading": "エスディーメモリーカード",
+    "cls": "製品名"
+  },
+  {
+    "written": "Hono",
+    "reading": "ホノ",
+    "cls": "製品名"
+  },
+  {
+    "written": "Minilla",
+    "reading": "ミニラ",
+    "cls": "製品名"
+  },
+  {
+    "written": "tokuhirom",
+    "reading": "トクヒロム",
+    "cls": "名前"
+  },
+  {
+    "written": "Songmu",
+    "reading": "ソンム",
+    "cls": "名前"
+  },
+  {
+    "written": "GitHub",
+    "reading": "ギットハブ",
+    "cls": "製品名"
+  },
+  {
+    "written": "Devin",
+    "reading": "デビン",
+    "cls": "製品名"
+  },
+  {
+    "written": "Auphonic",
+    "reading": "オーフォニック",
+    "cls": "製品名"
+  },
+  {
+    "written": "dora_e_m",
+    "reading": "ドラエム",
+    "cls": "名前"
+  },
+  {
+    "written": "あらたまいくお",
+    "reading": "あらたまいくお",
+    "cls": "名前"
+  },
+  {
+    "written": "あらたまいくおのマネジメントRadio",
+    "reading": "あらたまいくおのマネジメントラジオ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "金麦",
+    "reading": "きんむぎ",
+    "cls": "製品名"
+  },
+  {
+    "written": "モルツ",
+    "reading": "モルツ",
+    "cls": "製品名"
+  },
+  {
+    "written": "マルエフ",
+    "reading": "マルエフ",
+    "cls": "製品名"
+  },
+  {
+    "written": "アサヒビール",
+    "reading": "アサヒビール",
+    "cls": "会社名"
+  },
+  {
+    "written": "サントリー",
+    "reading": "サントリー",
+    "cls": "会社名"
+  },
+  {
+    "written": "キリン",
+    "reading": "キリン",
+    "cls": "会社名"
+  },
+  {
+    "written": "YEBISU",
+    "reading": "エビス",
+    "cls": "製品名"
+  },
+  {
+    "written": "YEBISU",
+    "reading": "イエビス",
+    "cls": "製品名"
+  },
+  {
+    "written": "サッポロビール",
+    "reading": "サッポロビール",
+    "cls": "会社名"
+  },
+  {
+    "written": "HEARTLAND",
+    "reading": "ハートランド",
+    "cls": "製品名"
+  },
+  {
+    "written": "ヤッホーブルーイング",
+    "reading": "ヤッホーブルーイング",
+    "cls": "会社名"
+  },
+  {
+    "written": "よなよなエール",
+    "reading": "よなよなエール",
+    "cls": "製品名"
+  },
+  {
+    "written": "COEDO",
+    "reading": "コエド",
+    "cls": "製品名"
+  },
+  {
+    "written": "COEDOBREWERY",
+    "reading": "コエドブルワリー",
+    "cls": "会社名"
+  },
+  {
+    "written": "伊勢角屋麦酒",
+    "reading": "いせかどやむぎしゅ",
+    "cls": "会社名"
+  },
+  {
+    "written": "ロマンスカー",
+    "reading": "ロマンスカー",
+    "cls": "製品名"
+  },
+  {
+    "written": "小田急電鉄",
+    "reading": "おだきゅうでんてつ",
+    "cls": "会社名"
+  },
+  {
+    "written": "ドクセル",
+    "reading": "ドクセル",
+    "cls": "会社名"
+  },
+  {
+    "written": "ピグマリオン効果",
+    "reading": "ピグマリオンこうか",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "幽遊白書",
+    "reading": "ゆうゆうはくしょ",
+    "cls": "製品名"
+  },
+  {
+    "written": "zono1009",
+    "reading": "ゾノ",
+    "cls": "名前"
+  },
+  {
+    "written": "syou6162",
+    "reading": "ショウロクイチロクニ",
+    "cls": "名前"
+  },
+  {
+    "written": "Copilot",
+    "reading": "コパイロット",
+    "cls": "製品名"
+  },
+  {
+    "written": "Cursor",
+    "reading": "カーソル",
+    "cls": "製品名"
+  },
+  {
+    "written": "SWE-2",
+    "reading": "エスダブリューイーツー",
+    "cls": "製品名"
+  },
+  {
+    "written": "XREAL",
+    "reading": "エックスリアル",
+    "cls": "会社名"
+  },
+  {
+    "written": "Microsoft",
+    "reading": "マイクロソフト",
+    "cls": "会社名"
+  },
+  {
+    "written": "SpaceX",
+    "reading": "スペースエックス",
+    "cls": "会社名"
+  },
+  {
+    "written": "Stailer",
+    "reading": "ステイラー",
+    "cls": "製品名"
+  },
+  {
+    "written": "PMBOK",
+    "reading": "ピーエムボック",
+    "cls": "製品名"
+  },
+  {
+    "written": "PMBOK",
+    "reading": "ピンボック",
+    "cls": "製品名"
+  },
+  {
+    "written": "DMBOK",
+    "reading": "ディーエムボック",
+    "cls": "製品名"
+  },
+  {
+    "written": "yasuhisa",
+    "reading": "ヤスヒサ",
+    "cls": "名前"
+  },
+  {
+    "written": "metabol",
+    "reading": "メタボル",
+    "cls": "製品名"
+  },
+  {
+    "written": "zplug",
+    "reading": "ゼットプラグ",
+    "cls": "製品名"
+  },
+  {
+    "written": "ドワンゴ",
+    "reading": "ドワンゴ",
+    "cls": "会社名"
+  },
+  {
+    "written": "10X",
+    "reading": "テンエックス",
+    "cls": "会社名"
+  },
+  {
+    "written": "Notion",
+    "reading": "ノーション",
+    "cls": "製品名"
+  },
+  {
+    "written": "Confluence",
+    "reading": "コンフルエンス",
+    "cls": "製品名"
+  },
+  {
+    "written": "Herdr",
+    "reading": "ハーダー",
+    "cls": "製品名"
+  },
+  {
+    "written": "esa",
+    "reading": "エサ",
+    "cls": "製品名"
+  },
+  {
+    "written": "esa",
+    "reading": "イーエスエー",
+    "cls": "製品名"
+  },
+  {
+    "written": "Go",
+    "reading": "ゴー",
+    "cls": "製品名"
+  },
+  {
+    "written": "GoConference",
+    "reading": "ゴーカンファレンス",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "ShowNote",
+    "reading": "ショーノート",
+    "cls": "製品名"
+  },
+  {
+    "written": "FFI",
+    "reading": "エフエフアイ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "synctest",
+    "reading": "シンクテスト",
+    "cls": "製品名"
+  },
+  {
+    "written": "httptest",
+    "reading": "エイチティーティーピーテスト",
+    "cls": "製品名"
+  },
+  {
+    "written": "MCP",
+    "reading": "エムシーピー",
+    "cls": "製品名"
+  },
+  {
+    "written": "hanhan1978",
+    "reading": "ハンハン",
+    "cls": "名前"
+  },
+  {
+    "written": "CLINE",
+    "reading": "クライン",
+    "cls": "製品名"
+  },
+  {
+    "written": "アラン・チューリング",
+    "reading": "アラン・チューリング",
+    "cls": "名前"
+  },
+  {
+    "written": "町田pm",
+    "reading": "まちだピーエム",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "CodeIgniter",
+    "reading": "コードイグナイター",
+    "cls": "製品名"
+  },
+  {
+    "written": "ysaito8015",
+    "reading": "ワイサイトウ",
+    "cls": "名前"
+  },
+  {
+    "written": "DebConf",
+    "reading": "デブコンフ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "TSKaigi",
+    "reading": "ティーエスカイギ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "fpmatsuri",
+    "reading": "エフピーまつり",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "旭川",
+    "reading": "あさひかわ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "ラムダッシュ",
+    "reading": "ラムダッシュ",
+    "cls": "製品名"
+  },
+  {
+    "written": "パナソニック",
+    "reading": "パナソニック",
+    "cls": "会社名"
+  },
+  {
+    "written": "NexDock",
+    "reading": "ネックスドック",
+    "cls": "製品名"
+  },
+  {
+    "written": "VLGothic",
+    "reading": "ブイエルゴシック",
+    "cls": "製品名"
+  },
+  {
+    "written": "TeX",
+    "reading": "テック",
+    "cls": "製品名"
+  },
+  {
+    "written": "TeX",
+    "reading": "テフ",
+    "cls": "製品名"
+  },
+  {
+    "written": "UTF-8",
+    "reading": "ユーティーエフエイト",
+    "cls": "製品名"
+  },
+  {
+    "written": "codoc",
+    "reading": "コドック",
+    "cls": "製品名"
+  },
+  {
+    "written": "はてなブログ",
+    "reading": "はてなブログ",
+    "cls": "製品名"
+  },
+  {
+    "written": "sago35tk",
+    "reading": "サゴサンゴティーケー",
+    "cls": "名前"
+  },
+  {
+    "written": "TinyGo",
+    "reading": "タイニーゴー",
+    "cls": "製品名"
+  },
+  {
+    "written": "TinyGoKeeb",
+    "reading": "タイニーゴーキーブ",
+    "cls": "製品名"
+  },
+  {
+    "written": "WorkLouder",
+    "reading": "ワークラウダー",
+    "cls": "会社名"
+  },
+  {
+    "written": "GopherCon",
+    "reading": "ゴーファーコン",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "koebiten",
+    "reading": "ケービテン",
+    "cls": "製品名"
+  },
+  {
+    "written": "Ebitengine",
+    "reading": "エビテンジン",
+    "cls": "製品名"
+  },
+  {
+    "written": "wasm",
+    "reading": "ワズム",
+    "cls": "製品名"
+  },
+  {
+    "written": "t_wada",
+    "reading": "ティーワダ",
+    "cls": "名前"
+  },
+  {
+    "written": "AGENTS.md",
+    "reading": "エージェンツエムディー",
+    "cls": "製品名"
+  },
+  {
+    "written": "SpecKit",
+    "reading": "スペックキット",
+    "cls": "製品名"
+  },
+  {
+    "written": "Kiro",
+    "reading": "キロ",
+    "cls": "製品名"
+  },
+  {
+    "written": "PowerPoint",
+    "reading": "パワーポイント",
+    "cls": "製品名"
+  },
+  {
+    "written": "ADR",
+    "reading": "エーディーアール",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "slidown",
+    "reading": "スライダウン",
+    "cls": "製品名"
+  },
+  {
+    "written": "kohsukekawa",
+    "reading": "コウスケカワ",
+    "cls": "名前"
+  },
+  {
+    "written": "攻殻機動隊",
+    "reading": "こうかくきどうたい",
+    "cls": "製品名"
+  },
+  {
+    "written": "ツール・ド・フランス",
+    "reading": "ツールドフランス",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "ガリビエ峠",
+    "reading": "ガリビエとうげ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "タデイ・ポガチャル",
+    "reading": "タデイ・ポガチャル",
+    "cls": "名前"
+  },
+  {
+    "written": "ランス・アームストロング",
+    "reading": "ランス・アームストロング",
+    "cls": "名前"
+  },
+  {
+    "written": "ヨナス・ヴィンゲゴー",
+    "reading": "ヨナス・ヴィンゲゴー",
+    "cls": "名前"
+  },
+  {
+    "written": "プリモシュ・ログリッチ",
+    "reading": "プリモシュ・ログリッチ",
+    "cls": "名前"
+  },
+  {
+    "written": "ラルプ・デュエズ",
+    "reading": "ラルプデュエズ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "乗鞍スカイライン",
+    "reading": "のりくらスカイライン",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "美ヶ原",
+    "reading": "うつくしがはら",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "エル・キャピタン",
+    "reading": "エルキャピタン",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "豆板醤",
+    "reading": "トウバンジャン",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "麻婆豆腐",
+    "reading": "マーボードウフ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "吉野川",
+    "reading": "よしのがわ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "rsync",
+    "reading": "アールシンク",
+    "cls": "製品名"
+  },
+  {
+    "written": "田中敦子",
+    "reading": "たなかあつこ",
+    "cls": "名前"
+  },
+  {
+    "written": "パトレイバー",
+    "reading": "パトレイバー",
+    "cls": "製品名"
+  },
+  {
+    "written": "EZY",
+    "reading": "イージー",
+    "cls": "製品名"
+  },
+  {
+    "written": "川口耕介",
+    "reading": "かわぐちこうすけ",
+    "cls": "名前"
+  },
+  {
+    "written": "Launchable",
+    "reading": "ランチャブル",
+    "cls": "製品名"
+  },
+  {
+    "written": "Launchable",
+    "reading": "ローンチャブル",
+    "cls": "製品名"
+  },
+  {
+    "written": "Jenkins",
+    "reading": "ジェンキンス",
+    "cls": "製品名"
+  },
+  {
+    "written": "CloudBees",
+    "reading": "クラウドビーズ",
+    "cls": "会社名"
+  },
+  {
+    "written": "CI/CD",
+    "reading": "シーアイシーディー",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "o0h",
+    "reading": "オーオーエイチ",
+    "cls": "名前"
+  },
+  {
+    "written": "FFmpeg",
+    "reading": "エフエフエムペグ",
+    "cls": "製品名"
+  },
+  {
+    "written": "Craig",
+    "reading": "クレイグ",
+    "cls": "製品名"
+  },
+  {
+    "written": "Riverside",
+    "reading": "リバーサイド",
+    "cls": "製品名"
+  },
+  {
+    "written": "Krisp",
+    "reading": "クリスプ",
+    "cls": "製品名"
+  },
+  {
+    "written": "Notta",
+    "reading": "ノッタ",
+    "cls": "製品名"
+  },
+  {
+    "written": "LISTEN",
+    "reading": "リッスン",
+    "cls": "製品名"
+  },
+  {
+    "written": "readline",
+    "reading": "リードライン",
+    "cls": "製品名"
+  },
+  {
+    "written": "readline.fm",
+    "reading": "リードラインエフエム",
+    "cls": "製品名"
+  },
+  {
+    "written": "オーディオテクニカ",
+    "reading": "オーディオテクニカ",
+    "cls": "会社名"
+  },
+  {
+    "written": "Logicool",
+    "reading": "ロジクール",
+    "cls": "会社名"
+  },
+  {
+    "written": "SHURE",
+    "reading": "シュア",
+    "cls": "会社名"
+  },
+  {
+    "written": "MV7",
+    "reading": "エムブイセブン",
+    "cls": "製品名"
+  },
+  {
+    "written": "Monaspace",
+    "reading": "モナスペース",
+    "cls": "製品名"
+  },
+  {
+    "written": "moralerspace",
+    "reading": "モラースペース",
+    "cls": "製品名"
+  },
+  {
+    "written": "UD新ゴ",
+    "reading": "ユーディーシンゴ",
+    "cls": "製品名"
+  },
+  {
+    "written": "モリサワ",
+    "reading": "モリサワ",
+    "cls": "会社名"
+  },
+  {
+    "written": "HackGen",
+    "reading": "ハックジェン",
+    "cls": "製品名"
+  },
+  {
+    "written": "yuru7",
+    "reading": "ユルナナ",
+    "cls": "名前"
+  },
+  {
+    "written": "BIZTER",
+    "reading": "ビズター",
+    "cls": "製品名"
+  },
+  {
+    "written": "Excalidraw",
+    "reading": "エクスカリドロー",
+    "cls": "製品名"
+  },
+  {
+    "written": "はなとちょうちょ",
+    "reading": "はなとちょうちょ",
+    "cls": "製品名"
+  },
+  {
+    "written": "WordPress",
+    "reading": "ワードプレス",
+    "cls": "製品名"
+  },
+  {
+    "written": "CakePHP",
+    "reading": "ケーキピーエイチピー",
+    "cls": "製品名"
+  },
+  {
+    "written": "Symfony",
+    "reading": "シンフォニー",
+    "cls": "製品名"
+  },
+  {
+    "written": "Laravel",
+    "reading": "ララベル",
+    "cls": "製品名"
+  },
+  {
+    "written": "PHP",
+    "reading": "ピーエイチピー",
+    "cls": "製品名"
+  },
+  {
+    "written": "Qiita",
+    "reading": "キータ",
+    "cls": "製品名"
+  },
+  {
+    "written": "CakeFest",
+    "reading": "ケーキフェスト",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "金城",
+    "reading": "きんじょう",
+    "cls": "名前"
+  },
+  {
+    "written": "吉祥寺pm",
+    "reading": "きちじょうじピーエム",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "suthio",
+    "reading": "スティオ",
+    "cls": "名前"
+  },
+  {
+    "written": "すてぃお",
+    "reading": "すてぃお",
+    "cls": "名前"
+  },
+  {
+    "written": "Speee",
+    "reading": "スピー",
+    "cls": "会社名"
+  },
+  {
+    "written": "identify",
+    "reading": "アイデンティファイ",
+    "cls": "会社名"
+  },
+  {
+    "written": "GビズID",
+    "reading": "ジービズアイディー",
+    "cls": "製品名"
+  },
+  {
+    "written": "タイミー",
+    "reading": "タイミー",
+    "cls": "会社名"
+  },
+  {
+    "written": "Ruby",
+    "reading": "ルビー",
+    "cls": "製品名"
+  },
+  {
+    "written": "Rails",
+    "reading": "レールズ",
+    "cls": "製品名"
+  },
+  {
+    "written": "ワインと鍋",
+    "reading": "ワインとなべ",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "大吉祥寺pm",
+    "reading": "だいきちじょうじピーエム",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "TRANBI",
+    "reading": "トランビ",
+    "cls": "製品名"
+  },
+  {
+    "written": "Rebuild",
+    "reading": "リビルド",
+    "cls": "製品名"
+  },
+  {
+    "written": "hak",
+    "reading": "ハク",
+    "cls": "名前"
+  },
+  {
+    "written": "ryoppippi",
+    "reading": "リョウピッピ",
+    "cls": "名前"
+  },
+  {
+    "written": "ccusage",
+    "reading": "シーシーユーセージ",
+    "cls": "製品名"
+  },
+  {
+    "written": "ghq",
+    "reading": "ジーエイチキュー",
+    "cls": "製品名"
+  },
+  {
+    "written": "x-motemen",
+    "reading": "エックスモテメン",
+    "cls": "名前"
+  },
+  {
+    "written": "k1LoW",
+    "reading": "ケーワンロウ",
+    "cls": "名前"
+  },
+  {
+    "written": "npm",
+    "reading": "エヌピーエム",
+    "cls": "製品名"
+  },
+  {
+    "written": "エドワード・スノーデン",
+    "reading": "エドワード・スノーデン",
+    "cls": "名前"
+  },
+  {
+    "written": "tagpr",
+    "reading": "タグピーアール",
+    "cls": "製品名"
+  },
+  {
+    "written": "git-wt",
+    "reading": "ギットダブリューティー",
+    "cls": "製品名"
+  },
+  {
+    "written": "zoxide",
+    "reading": "ゾキサイド",
+    "cls": "製品名"
+  },
+  {
+    "written": "vuls",
+    "reading": "バルス",
+    "cls": "製品名"
+  },
+  {
+    "written": "vuls",
+    "reading": "ヴァルス",
+    "cls": "製品名"
+  },
+  {
+    "written": "JSON",
+    "reading": "ジェイソン",
+    "cls": "製品名"
+  },
+  {
+    "written": "SQLite",
+    "reading": "エスキューライト",
+    "cls": "製品名"
+  },
+  {
+    "written": "MoonBit",
+    "reading": "ムーンビット",
+    "cls": "製品名"
+  },
+  {
+    "written": "Zig",
+    "reading": "ジグ",
+    "cls": "製品名"
+  },
+  {
+    "written": "CodeRabbit",
+    "reading": "コードラビット",
+    "cls": "製品名"
+  },
+  {
+    "written": "cubic",
+    "reading": "キュービック",
+    "cls": "製品名"
+  },
+  {
+    "written": "Rust",
+    "reading": "ラスト",
+    "cls": "製品名"
+  },
+  {
+    "written": "Bun",
+    "reading": "バン",
+    "cls": "製品名"
+  },
+  {
+    "written": "Codex",
+    "reading": "コデックス",
+    "cls": "製品名"
+  },
+  {
+    "written": "kawasima",
+    "reading": "カワシマ",
+    "cls": "名前"
+  },
+  {
+    "written": "Findy",
+    "reading": "ファインディ",
+    "cls": "会社名"
+  },
+  {
+    "written": "PR",
+    "reading": "ピーアール",
+    "cls": "固有名詞"
+  },
+  {
+    "written": "twada",
+    "reading": "ツワダ",
+    "cls": "名前"
+  }
+]
