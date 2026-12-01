@@ -204,6 +204,11 @@ def cmd_eval(args: argparse.Namespace) -> int:
     counted = {k for k, v in labels.items() if v.counted} if labels is not None else None
     if labels is None:
         print(f"note: no {NOUNS_FILE} yet (run `chapterbot nouns`); scoring every heading noun")
+    else:
+        unlisted = sorted({n for c in ref for n in evaluate.nouns(c.title)} - set(labels))
+        if unlisted:
+            print(f"warning: not in {NOUNS_FILE}, left out of the score: {', '.join(unlisted)} "
+                  "(run `chapterbot nouns` to add them)")
     rows = {}
     for name in args.pred:
         data = json.loads((run_dir / f"chapters-{name}.json").read_text(encoding="utf-8"))
