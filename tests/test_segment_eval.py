@@ -147,7 +147,7 @@ def test_noun_labels_roundtrip_and_scoring(tmp_path):
     assert [(l.noun, l.proper) for l in again] == [("ISUCON", "?"), ("kawasy", "?"), ("ゴール", "n")]
 
     counted = {k for k, v in loaded.items() if v.counted}
-    s = evaluate.score_nouns(ref, [Chapter(0, "ISUCON"), Chapter(300, "川崎さん")],
+    s = evaluate.score_nouns(ref, [Chapter(0, "ISUCON"), Chapter(300, "かわしさん")],
                              transcripts["whisper-l2"], spoken=counted)
     assert s.reference == ["ISUCON", "kawasy"] and s.heading_rate == 0.5
 
