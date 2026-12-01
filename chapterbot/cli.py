@@ -95,7 +95,8 @@ def cmd_transcribe(args: argparse.Namespace) -> int:
     seg = f"-{int(args.start)}s{int(args.duration)}" if args.duration else ""
     flac = audio.to_pcm16k(src, p.work / args.show / target.slug / f"audio{seg}.flac",
                            start=args.start or None, duration=args.duration)
-    transcript = amivoice.transcribe_file(flac, profile_words=_profile_for(args, target), offset=args.start or 0.0)
+    transcript = amivoice.transcribe_file(flac, profile_words=_profile_for(args, target), offset=args.start or 0.0,
+                                          session=args.session)
     out = p.runs / args.show / target.slug / f"amivoice-{args.dict}{seg}.json"
     transcript.save(out)
     print(f"{len(transcript.tokens)} tokens, {transcript.meta} -> {out}")
@@ -292,6 +293,7 @@ def build_parser() -> argparse.ArgumentParser:
     t.add_argument("--dict", choices=["none", "l1", "l2"], default="l2")
     t.add_argument("--start", type=float, default=0.0, help="segment start (seconds)")
     t.add_argument("--duration", type=float, default=None, help="segment length (seconds)")
+    t.add_argument("--session", help="re-read a finished job by its session id (no new charge)")
     t.set_defaults(func=cmd_transcribe)
 
     w = sub.add_parser("whisper", help="baseline: whisper.cpp with the vocabulary as initial prompt")

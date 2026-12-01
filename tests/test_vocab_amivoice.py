@@ -124,3 +124,30 @@ def test_transcript_roundtrip(tmp_path):
     t.save(tmp_path / "t.json")
     assert amivoice.Transcript.load(tmp_path / "t.json") == t
     assert t.text() == "ISUCONの"
+
+
+def test_results_from_async_v2_segments():
+    body = {"status": "completed", "text": "はい。ISUCON", "segments": [
+        {"text": "はい。", "results": [{"tokens": [{"written": "はい", "spoken": "はい", "starttime": 1504,
+                                                   "endtime": 1800, "confidence": 1.0}]}]},
+        {"text": "ISUCON", "results": [{"tokens": [{"written": "ISUCON", "spoken": "いすこん", "starttime": 48496,
+                                                    "endtime": 49000, "confidence": 0.9}]}]},
+    ]}
+    toks = amivoice.tokens_from_results(amivoice.results_from_body(body))
+    assert [(t.written, t.start) for t in toks] == [("はい", 1.504), ("ISUCON", 48.496)]
+    assert amivoice.results_from_body(RESULT) == RESULT["results"]
+
+
+def test_transcribe_file_rereads_session_and_refuses_empty_parse(tmp_path, monkeypatch):
+    import pytest
+
+    audio = tmp_path / "a.flac"
+    audio.write_bytes(b"")
+    monkeypatch.setattr(amivoice, "audio_length", lambda p: 3.0)
+    monkeypatch.setattr(amivoice, "submit", lambda *a, **k: pytest.fail("must not resubmit"))
+    monkeypatch.setattr(amivoice, "poll", lambda sid, **k: {"text": "x", "segments": [{"results": RESULT["results"]}]})
+    t = amivoice.transcribe_file(audio, session="abc")
+    assert t.meta["session"] == "abc" and t.tokens
+    monkeypatch.setattr(amivoice, "poll", lambda sid, **k: {"text": "x", "unknown": []})
+    with pytest.raises(RuntimeError):
+        amivoice.transcribe_file(audio, session="abc")
