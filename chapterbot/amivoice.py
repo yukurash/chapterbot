@@ -51,6 +51,14 @@ class Transcript:
         return cls([Token(**t) for t in data["tokens"]], data.get("audio_seconds", 0.0), data.get("meta", {}))
 
 
+def audio_length(path: Path) -> float:
+    """Length in seconds (FLAC/WAV/MP3 via mutagen); 0.0 if unknown."""
+    import mutagen
+
+    info = mutagen.File(path)
+    return float(info.info.length) if info is not None and info.info else 0.0
+
+
 def appkey() -> str:
     key = os.environ.get("AMIVOICE_APPKEY")
     if not key:
@@ -137,7 +145,7 @@ def transcribe_file(audio: Path, *, profile_words: str = "", offset: float = 0.0
     sid = submit(audio, profile_words=profile_words, extra=extra)
     body = poll(sid)
     tokens = tokens_from_results(body.get("results") or [], offset=offset)
-    return Transcript(tokens, float(body.get("audio_size", 0) or 0),
+    return Transcript(tokens, audio_length(audio),
                       {"session": sid, "mode": "async-v2", "elapsed": round(time.monotonic() - t0, 1),
                        "profile_words": profile_words.count("|") + 1 if profile_words else 0})
 

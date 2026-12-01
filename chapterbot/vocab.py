@@ -17,7 +17,7 @@ from .feed import Episode
 
 CLASSES = {"", "固有名詞", "名前", "地名", "会社名", "組織名", "製品名"}
 _KANA = re.compile(r"^[ぁ-ゖァ-ヺー・]+$")
-_FORBIDDEN = re.compile(r"[|\s:]")
+_FORBIDDEN = re.compile(r"[|\s:\"]")
 
 
 @dataclass(frozen=True)

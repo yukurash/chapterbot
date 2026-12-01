@@ -17,6 +17,7 @@ def test_normalize_rejects_bad_entries():
     assert vocab.normalize(vocab.Word("ｐｎｐｍ", "ぴーえぬぴーえむ", "製品名")).written == "pnpm"
     assert vocab.normalize(vocab.Word("Terraform Cloud", "テラフォームクラウド")) is None  # space
     assert vocab.normalize(vocab.Word("a|b", "えー")) is None
+    assert vocab.normalize(vocab.Word('a"b', "えー")) is None
     assert vocab.normalize(vocab.Word("Go", "go")) is None  # reading must be kana
     assert vocab.normalize(vocab.Word("Go", "ゴー", "謎")).cls == "固有名詞"
 
