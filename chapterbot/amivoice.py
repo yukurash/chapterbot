@@ -139,12 +139,22 @@ def poll(session_id: str, *, interval: float = 10.0, timeout: float = 3600.0,
             client.close()
 
 
+def results_from_body(body: dict) -> list[dict]:
+    """Async v2 puts results under segments[].results[]; sync/WebSocket use results[] at the top."""
+    if body.get("segments"):
+        return [r for seg in body["segments"] for r in (seg.get("results") or [])]
+    return body.get("results") or []
+
+
 def transcribe_file(audio: Path, *, profile_words: str = "", offset: float = 0.0,
-                    extra: dict[str, str] | None = None) -> Transcript:
+                    extra: dict[str, str] | None = None, session: str | None = None) -> Transcript:
+    """Submit (or, with session=, re-read an earlier job without paying again) and wait for the result."""
     t0 = time.monotonic()
-    sid = submit(audio, profile_words=profile_words, extra=extra)
+    sid = session or submit(audio, profile_words=profile_words, extra=extra)
     body = poll(sid)
-    tokens = tokens_from_results(body.get("results") or [], offset=offset)
+    tokens = tokens_from_results(results_from_body(body), offset=offset)
+    if not tokens and body.get("text"):
+        raise RuntimeError(f"AmiVoice job {sid} has text but no tokens were read; response shape changed?")
     return Transcript(tokens, audio_length(audio),
                       {"session": sid, "mode": "async-v2", "elapsed": round(time.monotonic() - t0, 1),
                        "profile_words": profile_words.count("|") + 1 if profile_words else 0})
