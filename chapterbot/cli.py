@@ -102,6 +102,127 @@ def cmd_transcribe(args: argparse.Namespace) -> int:
     return 0
 
 
+def _seg(args) -> str:
+    return f"-{int(args.start)}s{int(args.duration)}" if args.duration else ""
+
+
+def _run_dir(show: str, episode):
+    return config.paths().runs / show / episode.slug
+
+
+def cmd_whisper(args: argparse.Namespace) -> int:
+    from . import audio, feed, vocab, whisper
+
+    p = config.paths()
+    _, target = _episode(args.show, args.episode)
+    src = feed.download_audio(target, p.audio / args.show)
+    wav = audio.to_pcm16k(src, p.work / args.show / target.slug / f"audio{_seg(args)}.wav",
+                          start=args.start or None, duration=args.duration, fmt="wav")
+    prompt = ""
+    if args.dict != "none":
+        words = vocab.load_words(_episode_dir(args.show, target) / f"vocab-{args.dict}.json")
+        prompt = whisper.build_prompt([w.written for w in words])
+    t = whisper.transcribe(wav, prompt=prompt, offset=args.start or 0.0)
+    out = _run_dir(args.show, target) / f"whisper-{args.dict}{_seg(args)}.json"
+    t.save(out)
+    print(f"{len(t.tokens)} tokens -> {out}")
+    return 0
+
+
+def _hint(args, target) -> list[str] | None:
+    from . import vocab
+
+    if not args.hint:
+        return None
+    return [w.written for w in vocab.load_words(_episode_dir(args.show, target) / f"vocab-{args.hint}.json")]
+
+
+def cmd_chapters(args: argparse.Namespace) -> int:
+    import json
+    from dataclasses import asdict
+
+    from . import amivoice, chapters, segment
+
+    _, target = _episode(args.show, args.episode)
+    run_dir = _run_dir(args.show, target)
+    transcript = amivoice.Transcript.load(run_dir / f"{args.transcript}.json")
+    result, stats = segment.chapterize(transcript.tokens, vocab_hint=_hint(args, target))
+    name = f"chapters-{args.transcript}" + (f"-hint{args.hint}" if args.hint else "")
+    (run_dir / f"{name}.txt").write_text(chapters.format_chapters(result), encoding="utf-8")
+    (run_dir / f"{name}.json").write_text(json.dumps(
+        {"chapters": [asdict(c) for c in result], "stats": asdict(stats)}, ensure_ascii=False, indent=2),
+        encoding="utf-8")
+    print(chapters.format_chapters(result))
+    print(f"calls={stats.calls} in={stats.input_tokens} out={stats.output_tokens} -> {run_dir / name}.txt")
+    problems = chapters.validate(result)
+    print("valid" if not problems else "problems: " + "; ".join(problems))
+    return 0
+
+
+def cmd_eval(args: argparse.Namespace) -> int:
+    import json
+    from dataclasses import asdict
+
+    from . import amivoice, chapters, evaluate
+
+    _, target = _episode(args.show, args.episode)
+    run_dir = _run_dir(args.show, target)
+    lo, hi = args.start, (args.start + args.duration) if args.duration else float("inf")
+    ref = [c for c in target.chapters if lo <= c.start < hi]
+    rows = {}
+    for name in args.pred:
+        data = json.loads((run_dir / f"chapters-{name}.json").read_text(encoding="utf-8"))
+        pred = [chapters.Chapter(**c) for c in data["chapters"]]
+        transcript_name = name.split("-hint")[0]
+        tokens = amivoice.Transcript.load(run_dir / f"{transcript_name}.json").tokens
+        b = evaluate.score_boundaries(ref, pred)
+        n = evaluate.score_nouns(ref, pred, tokens)
+        e = evaluate.edit_cost(ref, pred)
+        rows[name] = {
+            "boundary": {"precision": b.precision, "recall": b.recall, "f1": b.f1,
+                         "median_offset": b.median_offset, "matched": b.matched,
+                         "predicted": b.predicted, "reference": b.reference},
+            "nouns": {"reference": n.reference, "in_transcript": n.in_transcript,
+                      "in_headings": n.in_headings, "transcript_rate": n.transcript_rate,
+                      "heading_rate": n.heading_rate},
+            "edit": asdict(e),
+            "llm": data["stats"],
+        }
+        print(f"{name}: F1={b.f1:.2f} (±30s, median {b.median_offset}) "
+              f"nouns transcript={n.transcript_rate:.0%} headings={n.heading_rate:.0%} "
+              f"edit +{e.lines_added}/-{e.lines_deleted}/~{e.lines_modified} chars={e.char_edits}")
+    out = run_dir / f"eval{_seg(args)}.json"
+    out.write_text(json.dumps(rows, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"-> {out}")
+    return 0
+
+
+def cmd_live(args: argparse.Namespace) -> int:
+    import asyncio
+    import json
+    from dataclasses import asdict
+
+    from . import audio, chapters, feed, live
+
+    p = config.paths()
+    _, target = _episode(args.show, args.episode)
+    src = feed.download_audio(target, p.audio / args.show)
+    pcm = audio.raw_pcm16k(src, start=args.start or None, duration=args.duration)
+    result = asyncio.run(live.run_live(pcm, profile_words=_profile_for(args, target), speed=args.speed,
+                                       vocab_hint=_hint(args, target)))
+    run_dir = _run_dir(args.show, target)
+    name = f"live-{args.dict}-x{args.speed:g}{_seg(args)}"
+    result.transcript.save(run_dir / f"{name}.json")
+    (run_dir / f"chapters-{name}.json").write_text(json.dumps(
+        {"chapters": [asdict(c) for c in result.chapters], "stats": asdict(result.stats),
+         "latency": result.latency, "audio_end_at": result.audio_end_at, "ready_at": result.ready_at},
+        ensure_ascii=False, indent=2), encoding="utf-8")
+    print(chapters.format_chapters(result.chapters))
+    print(f"audio ended at {result.audio_end_at:.1f}s, chapters ready at {result.ready_at:.1f}s "
+          f"-> {result.latency:.1f}s after the end")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="chapterbot", description=__doc__)
     parser.add_argument("--version", action="version", version=f"chapterbot {__version__}")
@@ -129,6 +250,39 @@ def build_parser() -> argparse.ArgumentParser:
     t.add_argument("--start", type=float, default=0.0, help="segment start (seconds)")
     t.add_argument("--duration", type=float, default=None, help="segment length (seconds)")
     t.set_defaults(func=cmd_transcribe)
+
+    w = sub.add_parser("whisper", help="baseline: whisper.cpp with the vocabulary as initial prompt")
+    w.add_argument("--show", required=True)
+    w.add_argument("--episode", type=int, required=True)
+    w.add_argument("--dict", choices=["none", "l1", "l2"], default="l2")
+    w.add_argument("--start", type=float, default=0.0)
+    w.add_argument("--duration", type=float, default=None)
+    w.set_defaults(func=cmd_whisper)
+
+    c = sub.add_parser("chapters", help="chapterize a saved transcript (rolling 5-min windows)")
+    c.add_argument("--show", required=True)
+    c.add_argument("--episode", type=int, required=True)
+    c.add_argument("--transcript", required=True, help="file stem under runs/, e.g. amivoice-l2")
+    c.add_argument("--hint", choices=["l1", "l2"], help="give the LLM the word list (post-correction)")
+    c.set_defaults(func=cmd_chapters)
+
+    e = sub.add_parser("eval", help="compare chapters with the show notes")
+    e.add_argument("--show", required=True)
+    e.add_argument("--episode", type=int, required=True)
+    e.add_argument("--pred", nargs="+", required=True, help="transcript names (optionally -hintl2)")
+    e.add_argument("--start", type=float, default=0.0)
+    e.add_argument("--duration", type=float, default=None)
+    e.set_defaults(func=cmd_eval)
+
+    lv = sub.add_parser("live", help="pseudo-live: WebSocket streaming + rolling chapters")
+    lv.add_argument("--show", required=True)
+    lv.add_argument("--episode", type=int, required=True)
+    lv.add_argument("--dict", choices=["none", "l1", "l2"], default="l2")
+    lv.add_argument("--hint", choices=["l1", "l2"])
+    lv.add_argument("--speed", type=float, default=1.0, help="1 = real time")
+    lv.add_argument("--start", type=float, default=0.0)
+    lv.add_argument("--duration", type=float, default=None)
+    lv.set_defaults(func=cmd_live)
     return parser
 
 
