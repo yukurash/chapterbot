@@ -17,7 +17,7 @@ import httpx
 
 from .chapters import Chapter, parse_chapters
 
-USER_AGENT = "chapterbot/0.1 (+https://github.com/yukurash/chapterbot)"
+USER_AGENT = "chapterbot/0.1"
 NS = {
     "itunes": "http://www.itunes.com/dtds/podcast-1.0.dtd",
     "content": "http://purl.org/rss/1.0/modules/content/",
