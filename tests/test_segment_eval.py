@@ -58,7 +58,7 @@ def test_score_boundaries():
 
 
 def test_score_nouns_and_upper_bound():
-    ref = [Chapter(0, "ISUCON 2026 の振り返り"), Chapter(300, "Devin と ccusage")]
+    ref = [Chapter(0, "ISUCON の振り返り"), Chapter(300, "Devin と ccusage")]
     pred = [Chapter(0, "ISUCONの振り返り"), Chapter(300, "デビンの話")]
     tokens = toks([(0, "ISUCON", 1), (10, "デビン", 1), (20, "ccusage", 1)])
     s = evaluate.score_nouns(ref, pred, tokens)
@@ -112,3 +112,60 @@ def test_live_processes_windows_during_stream(monkeypatch):
     result = asyncio.run(live.run_live(pcm, speed=0, run=fake_run))
     assert [c.title for c in result.chapters] == ["オープニング", "Rust", "まとめ"]
     assert result.stats.calls == 3
+
+
+def test_mark_review_skips_generic_and_joins_subword_tokens():
+    from chapterbot import terms
+
+    assert terms.is_generic("OSS") and terms.is_generic("9") and terms.is_generic("X")
+    assert not terms.is_generic("Plan") and not terms.is_generic("kawasy")
+    tokens = toks([(0, "OSS", 0.2), (1, "と", 0.9), (2, "Plan", 0.9), (3, "9", 0.1),
+                   (4, "Real", 0.9), (5, "ities", 0.4)])
+    chapters = [Chapter(0, "OSSとPlan 9とRealities")]
+    segment.mark_review(chapters, tokens)
+    assert chapters[0].needs_review == ["Realities"]  # whisper splits words; the weak piece counts
+
+
+def test_word_confidence_takes_best_occurrence():
+    tokens = toks([(0, "ISUCON", 0.3), (10, "ISU", 0.9), (11, "CON", 0.8)])
+    assert segment.word_confidence("isucon", tokens) == 0.8
+    assert segment.word_confidence("Devin", tokens) is None
+
+
+def test_noun_labels_roundtrip_and_scoring(tmp_path):
+    ref = [Chapter(0, "ゴールとISUCON"), Chapter(300, "kawasy さんの話")]
+    transcripts = {"whisper-l2": toks([(0, "ゴール", 1), (5, "ISUCON", 1)])}
+    labels = evaluate.candidate_labels(ref, transcripts)
+    assert [(l.noun, l.spoken) for l in labels] == [("ISUCON", "y"), ("kawasy", "?"), ("ゴール", "y")]
+    assert labels[0].note == "heard in: whisper-l2"
+
+    path = tmp_path / "ref-nouns.tsv"
+    labels[2].proper = "n"  # generic word, set by hand
+    evaluate.save_labels(path, labels)
+    loaded = evaluate.load_labels(path)
+    again = evaluate.candidate_labels(ref, transcripts, loaded)  # refresh keeps hand labels
+    assert [(l.noun, l.proper) for l in again] == [("ISUCON", "?"), ("kawasy", "?"), ("ゴール", "n")]
+
+    counted = {k for k, v in loaded.items() if v.counted}
+    s = evaluate.score_nouns(ref, [Chapter(0, "ISUCON"), Chapter(300, "川崎さん")],
+                             transcripts["whisper-l2"], spoken=counted)
+    assert s.reference == ["ISUCON", "kawasy"] and s.heading_rate == 0.5
+
+
+def test_load_labels_rejects_bad_values(tmp_path):
+    import pytest
+
+    path = tmp_path / "ref-nouns.tsv"
+    path.write_text("noun\tproper\tspoken\tnote\nISUCON\tyes\ty\t\n", encoding="utf-8")
+    with pytest.raises(ValueError):
+        evaluate.load_labels(path)
+
+
+def test_nouns_keep_multiword_names():
+    assert evaluate.nouns("Plan 9とGo") == {"Plan 9", "Go"}
+    assert evaluate.nouns("Even G2 と Data Vault、LLM高騰") == {"Even G2", "Data Vault"}
+
+
+def test_noun_rates_are_none_without_reference():
+    s = evaluate.score_nouns([Chapter(0, "保守の話")], [Chapter(0, "保守")], [])
+    assert s.reference == [] and s.heading_rate is None and s.transcript_rate is None
